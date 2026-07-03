@@ -1,0 +1,86 @@
+Student_ID,Full_Name,Gender,Date_of_Birth,Phone,Email,Program,Level,Intake_Year,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+RP30079,Iradukunda Mugisha,F,29 Aug 2002,+250781122299,iradukunda.mugisha@rp.ac.rw,BBA,L5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30001,Manzi Habimana,Male,20 Dec 2003,,manzi.habimana@rp.ac.rw,Business Administration,L5,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30069,Uwimana Gashumba,M,2001-06-20,+250783404337,uwimana.gashumba@rp.ac.rw,Business Administration,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30023,Gasana Sebazungu,Female,31/10/1999,0745 398 628,gasana.sebazungu@rp.ac.rw,agricultural,Level 3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30013,Niyonzima HAKIZIMANA,male,08/09/1997,0715-406-417,niyonzima.hakizimana@rp.ac.rw,agricultural,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30032,ingabire   sebazungu,,1998-04-04,0726-356-022,ingabire.sebazungu@rp.ac.rw,Agriculture,L3,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30011,Mukamana Umubyeyi,male,20 Jul 1995,0775-240-148,mukamana.umubyeyi@rp.ac.rw,BBA,Level 4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30019,Rukundo Bizimungu,female,1996-01-18,0758562614,rukundo.bizimungu@rp.ac.rw,Civil Eng,Level 6,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30005,Ndayisaba Hakizimana,female,06/29/1998,0717-793-238,ndayisaba.hakizimana@rp.ac.rw,Accounting,Level 4,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30067,Uwimana Ntirenganya,M,12/04/1999,0765 146 040,uwimana.ntirenganya@rp.ac.rw,Nursng,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30041,Bizimana Hakizimana,,20 Oct 2000,0724 926 932,bizimana.hakizimana@rp.ac.rw,agricultural,Level 5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30048,Mukamana Uwimana,,2003-02-09,,mukamana.uwimana@rp.ac.rw,Civil Engineering,LEVEL 3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30036,Bizimana Mugisha,Female,2000-09-01,0707-139-848,bizimana.mugisha@rp.ac.rw,BBA,L4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30073,Uwera Twagirayezu,F,03/17/2003,0739561372,uwera.twagirayezu@rp.ac.rw,CIVIL ENGINEERING,Level 4,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30056,Niyonzima Hakizimana,F,,0763 353 574,niyonzima.hakizimana@rp.ac.rw,AGRICULTURE,L4,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30055,Ndayisaba Kamanzi,female,1998-12-18,0738 736 704,ndayisaba.kamanzi@rp.ac.rw,Agriculture,L5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30034,tuyishime Hakizimana,M,20 Aug 2002,0711631873,tuyishime.hakizimana@rp.ac.rw,AGRICULTURE,Level 4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30078,Gasana Bizimungu,F,1997-03-11,+250784956121,gasana.bizimungu@rp.ac.rw,Accounting,L5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30043,Gahire Ndagijimana@#,Male,31/12/2003,0728874312,gahire.ndagijimana@#@rp.ac.rw,Nursing,Level 5,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30050,Uwimana Bizimungu,Female,03 May 2000,0790 728 012,uwimana.bizimungu@rp.ac.rw,ACCOUNTING,Level 6,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30012,NDAYISABA Nsanzimana,Female,26 Oct 2003,0734-261-923,ndayisaba.nsanzimana@rp.ac.rw,business administration,L4,1899,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30031,Ishimwe Kamanzi,Female,1997-05-28,,ishimwe.kamanzi@rp.ac.rw,Agriculture,Level 6,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30040,Ishimwe Uwimana,F,2003-07-03,+250786543627,ishimwe.uwimana@rp.ac.rw,ACCOUNTING,L5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30029,Muhire Hakizimana,M,03 Mar 1998,+250786617071,muhire.hakizimana@rp.ac.rw,ACCOUNTING,L3,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30010,Ishimwe Gashumba,Female,2003-24-03,0708583825,ishimwe.gashumba@rp.ac.rw,Civil Eng,Level 6,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30065,Niyonzima Nsanzimana  ,Male,1997-04-18,0739-439-457,niyonzima.nsanzimana@rp.ac.rw,Acctg,L3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30006,Niyonzima Ntirenganya,F,07/15/1997,+250789425652,niyonzima.ntirenganya@rp.ac.rw,Civil Eng,Level 6,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30046,Uwera Ntirenganya,M,15 Jun 1995,+250789090463,,software engineering,L3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30032,Ingabire   Sebazungu,,1998-04-04,0726-356-022,ingabire.sebazungu@rp.ac.rw,Agriculture,L3,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30035,Uwera   Bizimungu,Female,09/17/1997,0783 350 902,uwera.bizimungu@rp.ac.rw,Agriculture,L4,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30045,Bizimana Habimana,,05 Oct 2001,0725 438 480,bizimana.habimana@rp.ac.rw,CIVIL ENGINEERING,Level 3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30016,uwineza mugisha,,2001-06-06,+250786039205,uwineza.mugisha@rp.ac.rw,Soft. Eng,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30017,Gasana Nzabahimana,female,01/01/2000,0738 856 527,gasana.nzabahimana@rp.ac.rw,BBA,Level 6,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30066,Ishimwe   Mugisha,F,25 Apr 1997,0727789431,ishimwe.mugisha@rp.ac.rw,BBA,Level 3,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30008,Iradukunda Twagirayezu,,2002-06-09,,iradukunda.twagirayezu@rp.ac.rw,Acctg,Level 3,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30070,Uwera Ndagijimana  ,M,15 Sep 2001,0788 255 629,uwera.ndagijimana@rp.ac.rw,Nursing,L4,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30057,Bizimana Habimana,Female,10/12/2002,+250780581629,bizimana.habimana@rp.ac.rw,ACCOUNTING,L3,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30020,Uwimana Kamanzi,Female,18/07/2000,0720-430-977,uwimana.kamanzi@rp.ac.rw,Nursing,L5,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30071,NSHIMIYIMANA Nzabahimana,Female,1999-01-15,0777 820 582,nshimiyimana.nzabahimana@rp.ac.rw,Soft. Eng,Level 5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30026,manzi Mugisha,,01/20/1995,0712397283,manzi.mugisha@rp.ac.rw,Accounting,Level 5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30054,Mukamana Mugisha,Male,10/09/1996,0753-076-248,mukamana.mugisha@rp.ac.rw,Agric,LEVEL 3,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30014,Nshimiyimana niyomukiza,F,15 Sep 1997,0744485645,nshimiyimana.niyomukiza@rp.ac.rw,AGRICULTURE,LEVEL 3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30062,kayitesi Habimana,,2001-02-10,0713721433,,Soft. Eng,Level 6,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30004,Kayitesi   Mugisha,,30 Mar 2003,0782210531,kayitesi.mugisha@rp.ac.rw,Software Engineering,LEVEL 3,1899,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30018,NSHIMIYIMANA ndagijimana,Female,21/12/2001,0755-752-250,nshimiyimana.ndagijimana@rp.ac.rw,software engineering,L3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30039,Iradukunda Mugisha,F,1995-24-06,0736 667 776,iradukunda.mugisha@rp.ac.rw,nursing,L5,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30009,mukamana Nsanzimana,male,06/01/1996,,mukamana.nsanzimana@rp.ac.rw,CIVIL ENGINEERING,Level 5,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30068,BIZIMANA Nzabahimana,Female,2000-05-05,0784409712,bizimana.nzabahimana@rp.ac.rw,Agriculture,L5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30007,MUTONI Mugisha,,1999-14-06,0796737948,mutoni.mugisha@rp.ac.rw,Business Admin,L4,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30037,Niyonzima Bizimungu,,02/13/2003,0706090691,niyonzima.bizimungu@rp.ac.rw,Civil Eng,Level 4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30077,Habimana hakizimana,F,,+250787396102,habimana.hakizimana@rp.ac.rw,Business Administration,Level 5,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30063,Uwimana   Twagirayezu,female,12 Aug 2000,0747068103,uwimana.twagirayezu@rp.ac.rw,Business Admin,LEVEL 3,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30051,Niyonzima Niyomukiz@,F,1996-27-10,0764538044,niyonzima.niyomukiz@@rp.ac.rw,nursing,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30047,Uwineza Twagirayezu,male,12/07/2002,0717-158-102,uwineza.twagirayezu@rp.ac.rw,Soft. Eng,L4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30018,nshimiyimana ndagijimana,Female,21/12/2001,0755-752-250,nshimiyimana.ndagijimana@rp.ac.rw,software engineering,L3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30016,Uwineza Mugisha,,2001-06-06,+250786039205,uwineza.mugisha@rp.ac.rw,Soft. Eng,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30028,Kayitesi Sebazungu,M,1996-04-21,0773605079,kayitesi.sebazungu@rp.ac.rw,Soft. Eng,L4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30042,Tuyishime Sebazungu,Male,,0705155323,tuyishime.sebazungu@rp.ac.rw,Accounting,L4,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30059,INGABIRE ndagijimana,,,+250782400615,ingabire.ndagijimana@rp.ac.rw,BBA,Level 5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30027,Manzi Sebazungu,,1999-12-29,0714415298,manzi.sebazungu@rp.ac.rw,Business Admin,Level 5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30049,Kayitesi Niyomukiza,female,1997-03-28,,kayitesi.niyomukiza@rp.ac.rw,Civil Eng,Level 6,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30025,TUYISHIME H@bim@n@,Female,12/27/1996,0751571840,tuyishime.h@bim@n@@rp.ac.rw,NURSING,Level 3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30044,Tuyishime Kamanzi,Male,12/12/1999,0795 515 122,tuyishime.kamanzi@rp.ac.rw,Accountng,Level 5,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30065,niyonzima nsanzimana  ,Male,1997-04-18,0739-439-457,niyonzima.nsanzimana@rp.ac.rw,Acctg,L3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30076,Tuyishime Bizimungu,female,09/21/2002,,,civil engg,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30058,Gahire Uwimana,Female,1999-01-30,0797-824-575,gahire.uwimana@rp.ac.rw,nursing,Level 6,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30033,Muhire Sebazungu,F,04 Aug 1999,0774906072,muhire.sebazungu@rp.ac.rw,BBA,Level 4,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30052,uwimana gashumba,,1995-02-19,+250789194575,uwimana.gashumba@rp.ac.rw,agricultural,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30060,Gahire Niyomukiza,male,21 Mar 1997,0710587525,gahire.niyomukiza@rp.ac.rw,software engineering,L4,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30064,Manzi Umubyeyi,,1999-15-06,0748 586 239,manzi.umubyeyi@rp.ac.rw,ACCOUNTING,L3,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30074,Mukamana Ndagijimana,,1998-25-05,,mukamana.ndagijimana@rp.ac.rw,business administration,Level 6,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30038,Tuyishime Nzabahimana,male,16/01/2000,0777-278-532,tuyishime.nzabahimana@rp.ac.rw,agricultural,L5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30030,Nshimiyimana ndagijimana,male,1996-01-01,0708004635,nshimiyimana.ndagijimana@rp.ac.rw,Civil Eng,L5,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30002,Niyonzima Ntirenganya,,1997-07-28,0745-023-290,niyonzima.ntirenganya@rp.ac.rw,software engineering,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30053,Rukundo Uwimana,M,30 Sep 2002,0767-772-266,rukundo.uwimana@rp.ac.rw,Business Administration,L5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30022,Manzi Nzabahimana,F,1998-01-07,0720878057,manzi.nzabahimana@rp.ac.rw,business administration,Level 4,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30003,uwimana Twagirayezu,Female,03/03/1999,0725 120 734,uwimana.twagirayezu@rp.ac.rw,AGRICULTURE,L3,2020,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30024,Manzi Twagirayezu,Female,09/12/2000,+250782207151,manzi.twagirayezu@rp.ac.rw,Accounting,L5,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30080,Ishimwe Habimana,female,2000-04-24,,ishimwe.habimana@rp.ac.rw,civil engg,L4,2023,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30075,habimana Nsanzimana,F,2002-02-06,0799 799 070,habimana.nsanzimana@rp.ac.rw,software engineering,L3,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30021,Muhire Bizimungu,Female,12/28/2003,0725 389 218,muhire.bizimungu@rp.ac.rw,AGRICULTURE,Level 6,1899,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30061,Iradukunda Gashumba,,1998-20-08,0727-112-218,iradukunda.gashumba@rp.ac.rw,AGRICULTURE,L4,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30072,MUHIRE Gashumba,male,,,,agricultural,Level 5,2021,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30015,Muhire Umubyeyi,,04 Oct 2003,0760-919-191,muhire.umubyeyi@rp.ac.rw,Nursing,L5,2022,CAM003,Musanze,students_musanze.csv,2026-02-19
+RP30052,Uwimana Gashumba,,1995-02-19,+250789194575,uwimana.gashumba@rp.ac.rw,agricultural,LEVEL 3,2022,CAM003,Musanze,students_musanze.csv,2026-02-19

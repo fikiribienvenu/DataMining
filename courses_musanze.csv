@@ -1,0 +1,61 @@
+Course_Code,Course_Title,Program,Credits,Semester,Level,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+SE101 ,Intro to Programming,SW Engineering,-1,Semester 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+SE-102,Web Development Basics,SW Engineering,3,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+SE2-01,Database Systems,software engineering,three,Sem 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+SE202,Software Design,Software Engineering,5,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+se301,Mobile Development,SW Engineering,4,2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+SE3-02,Cloud Computing,Soft. Eng,4,Sem 1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CE-101,Engineering Maths,Civil Engineering,3,2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CE102,Structural Analysis,Civil Engineering,4,1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ce201,Fluid Mechanics,CIVIL ENGINEERING,three,Sem 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CE-202,Geotechnics  ,CIVIL ENGINEERING,4,1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CE-301,Transportation Eng,civil engg,3,Sem 2,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CE-302,Environmental Eng,civil engg,three,Sem 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+BA1-01,Principles of Management,Business Administration,three,S1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ba102,Marketing Fundamentals,BBA,,Semester 1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+BA-201,Financial Accounting,Business Admin,3,1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ba202,Business Statistics,Business Administration,5,S1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+BA301 ,Strategic Management,BBA,-1,Sem 2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ba302,Human Resources,Business Admin,three,S1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU101 ,Anatomy & Physiology,nursing,3,2,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU1-02,Pharmacology,NURSING,-1,Sem 2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU201 ,Clinical Nursing,Nursing,5,1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU2-02,Mental Health,NURSING,,S1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU-301,Community Health,NURSING,,Semester 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+NU3-02,Obstetrics,Nursing,three,2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG101,Crop Science,AGRICULTURE,,Semester 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG102 ,Animal Science,Agric,three,1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG201 ,Soil Science,agricultural,3,Sem 2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG202,Agribusiness,Agriculture,3,S1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG301 ,Food Processing,Agric,three,Sem 2,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AG302 ,Irrigation,Agriculture,5,S1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE1-01,Circuit Theory,EEng,-1,2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE1-02,Digital Electronics  ,EEng,3,2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE2-01,Power Systems,Electrical Engineering,3,Semester 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE-202,Control Systems,Elec. Eng,4,Sem 2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE301 ,Telecommunications,Elec. Eng,5,Sem 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+EE3-02,Renewable Energy,Electrical Eng.,three,S2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS1-01,Intro to CS,Computer Science,,S2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS-102,Algorithms,computer science,4,Sem 2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS-201,Operating Systems,CS,,Semester 1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS-202,Computer Networks,CS,3,Semester 1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS3-01,Artificial Intelligence,Comp Science,-1,S2,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+CS3-02,Cybersecurity,Comp Science,,Sem 1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AC101,Financial Accounting I,Accounting,-1,S1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AC102,Cost Accounting,Acctg,3,S2,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ac201,Taxation,Accountng,5,S2,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AC2-02,Audit & Assurance,ACCOUNTING,three,S1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+AC3-01,Advanced Accounting,ACCOUNTING,5,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ac302,Public Finance,Accountng,5,Sem 2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+to101,Tourism Principles,TOURISM,5,Sem 2,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+TO1-02,Hospitality Management,Tourism,3,S1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+TO-201,Travel Operations,TOURISM,3,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+TO202,Event Management,tourism,3,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+TO-301,Eco-tourism,tourism,3,Semester 1,Level 4,CAM003,Musanze,courses_musanze.csv,2026-02-19
+TO3-02,Tour Guiding,tourism,5,Semester 1,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME101 ,Engineering Drawing,Mechanical Engineering,3,Sem 1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME1-02,Thermodynamics,Mech. Eng,-1,Semester 1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME-201,Fluid Power,Mech. Eng,4,Sem 2,Level 3,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME202,Manufacturing Processes,Mech. Eng,4,Semester 1,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME-301,Machine Design,mech engineering,,1,Level 5,CAM003,Musanze,courses_musanze.csv,2026-02-19
+ME302 ,Maintenance Eng,mech engineering,three,Sem 2,Level 6,CAM003,Musanze,courses_musanze.csv,2026-02-19

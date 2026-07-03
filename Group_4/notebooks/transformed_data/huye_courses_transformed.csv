@@ -1,0 +1,33 @@
+Student_ID,Course_Code,Course_Title,Credits,Academic_Year,Semester
+HUY1069,IT201,Programming Fundamentals,4,2024/2025,2
+HUY1073,IT201,Web Development,5,2024/2025,2
+HUY1062,DS401,Programming Fundamentals,5,2023/2024,1
+HUY1059,CS101,Web Development,4,2023/2024,1
+HUY1078,IT201,Machine Learning,5,2023/2024,2
+HUY1036,CS101,Programming Fundamentals,3,2023/2024,2
+HUY1021,CS101,Data Structures,6,2024/2025,2
+HUY1067,IT201,Web Development,4,2024/2025,1
+HUY1016,IT201,Data Structures,3,2023/2024,2
+HUY1011,SE301,Programming Fundamentals,4,2023/2024,2
+HUY1144,CS101,Data Structures,6,2023/2024,1
+HUY1137,SE301,Programming Fundamentals,6,2023/2024,1
+HUY1021,IT201,Data Structures,3,2023/2024,1
+HUY1119,MT101,Data Structures,5,2023/2024,2
+HUY1013,IT201,Data Structures,6,2024/2025,1
+HUY1028,SE301,Data Structures,3,2024/2025,1
+HUY1028,DS401,Database Systems,4,2024/2025,1
+HUY1133,MT101,Mathematics,4,2024/2025,2
+HUY1028,CS101,Mathematics,5,2024/2025,1
+HUY1098,CS101,Machine Learning,6,2024/2025,2
+HUY1140,IT201,Machine Learning,4,2023/2024,1
+HUY1028,SE301,Database Systems,6,2024/2025,2
+HUY1074,CS101,Mathematics,4,2024/2025,1
+HUY1115,DS401,Web Development,5,2024/2025,2
+HUY1031,DS401,Machine Learning,4,2023/2024,2
+HUY1083,CS101,Mathematics,3,2024/2025,2
+HUY1024,CS101,Web Development,5,2023/2024,2
+HUY1011,MT101,Data Structures,5,2024/2025,1
+HUY1014,CS101,Machine Learning,4,2023/2024,2
+HUY1049,CS101,Web Development,4,2024/2025,1
+HUY1016,MT101,Programming Fundamentals,4,2023/2024,1
+HUY1072,CS101,Mathematics,4,2023/2024,1

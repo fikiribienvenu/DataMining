@@ -1,0 +1,329 @@
+Student_ID,Course_Code,Assessment_Type,Mark,Academic_Year,Semester,Assessment_Date,Attendance_Rate,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+RP30049,EE2-02,assignment,48.8,2024/2025,1,2023-07-18,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30046,CS201 ,CAT,66.7,2024/2025,Sem 1,02/19/2022,95.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30033,me201,assignment,62.0,2022-2023,Sem 2,06/02/2024,86.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30069,AG102,ASSIGNMENT,65.7,2022/2023,1,31/08/2024,99.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30029,ce102,assignment,110.1,2022/2023,S1,03/16/2022,62.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30059,CE1-01,CAT,51.1,2023-24,1,2024-10-05,79.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30061,ce102,CAT,45.4,2024/25,S2,01/06/2023,92.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30077,CE202,Exam,52.3,2023-24,S2,03/12/2022,80.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30051,ce101,assignment,84.7,2023-24,2,2023-22-07,100.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30065,cs102,EXAM,81.3,2023-24,1,2024-04-10,98.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30009,CE102 ,ASSIGNMENT,84.6,2022/2023,S1,2022-11-30,61.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30072,ME1-01,Assignment,,2024/2025,S2,12/08/2023,78.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30049,EE2-02,assignment,48.8,2024/2025,1,2023-07-18,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30070,CE2-02,Assignment,107.1,2024/2025,S1,01/28/2025,79.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30074,ME201,exam,40.0,2024/2025,S2,04 Dec 2024,51.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30026,ee102,Cat,46.3,2024/2025,Sem 2,2022-04-05,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30020,TO2-01,Exam,67.1,2024/2025,Sem 2,14 Jul 2022,68.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30020,TO1-01,CAT,53.9,2023/2024,Sem 1,26/08/2023,94.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30011,EE1-02,Assignment,57.2,2024/25,1,2023-01-19,55.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30001,AC1-02,Assignment,,2024/2025,S1,2025-23-06,94.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30012,ME201 ,Practical,95.8,2022-2023,Sem 2,28/06/2023,68.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30039,TO2-02,CAT,58.5,2023/2024,S2,2024-01-01,91.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30048,CE201,Exam,88.1,2024/25,S2,2023-30-11,58.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30003,AC201,exam,-11.5,2024/25,2,20/07/2022,58.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30029,CE201 ,Exam,50.4,2024/25,S1,2023-18-08,69.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30059,CE1-01,CAT,51.1,2023-24,1,2024-10-05,79.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30035,TO201,ASSIGNMENT,,2023/2024,S1,16/03/2022,69.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30045,se201,assignment,42.3,2024/25,1,22 Jul 2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30055,ee202,Cat,66.8,2023-24,S2,2023-05-23,96.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30061,CE2-01,Cat,46.9,2022-2023,2,11 Feb 2024,94.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30058,TO101 ,Practical,50.5,2024/25,Sem 1,2024-20-11,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30047,ag102,EXAM,57.5,2022/2023,2,2024-26-04,75.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30052,AC2-01,Assignment,108.1,2024/2025,Sem 1,27 Oct 2022,72.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30039,to102,EXAM,23.3,2024/2025,1,2023-09-24,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30021,ag101,exam,63.5,2024/25,1,2023-21-02,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30018,CE202,CAT,68.1,2022/2023,S2,17/08/2022,87.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30073,ce202,EXAM,73.3,2022-2023,Sem 2,09/17/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30005,CE102,Exam,76.9,2023/2024,Sem 1,2025-01-29,53.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30014,CE202,Assignment,58.6,2024/25,Sem 2,31 Dec 2022,57.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30062,BA2-02,ASSIGNMENT,82.7,2024/25,S1,30/10/2024,75.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30022,BA202,EXAM,60.4,2023-24,S2,11/03/2024,98.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30041,CE201,Practical,-14.6,2023-24,Sem 1,28/01/2023,88.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30045,se202,assignment,73.9,2022/2023,S1,18 Oct 2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30018,CE102 ,Exam,66.5,2023/2024,Sem 1,25 Jan 2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30048,CE102 ,CAT,,2022/2023,1,2022-10-22,55.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30021,AG202 ,Exam,62.3,2024/25,Sem 2,2024-20-10,95.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30031,ba101,assignment,39.3,2024/25,S2,16/09/2023,71.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30080,CE101 ,Exam,61.4,2022/2023,1,2022-11-10,85.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30056,nu102,Cat,51.0,2023/2024,S1,08/22/2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30013,ce101,EXAM,94.3,2022/2023,1,2022-04-30,95.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30050,ME1-02,EXAM,66.7,2023/2024,Sem 1,2024-10-16,73.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30040,NU201 ,ASSIGNMENT,85.9,2023-24,Sem 1,2022-07-18,80.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30001,AC202 ,Exam,45.8,2023-24,Sem 2,05/11/2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30050,ME1-01,Cat,75.1,2024/2025,S1,2022-07-09,80.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30050,ME2-01,Assignment,44.8,2024/25,S2,04 Jul 2023,76.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30024,CE101 ,Assignment,68.0,2023-24,2,2025-14-02,84.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30003,ac101,EXAM,46.4,2022/2023,S1,2025-31-01,65.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30039,TO101 ,exam,67.6,2022-2023,S1,2023-03-29,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30079,BA2-02,assignment,84.2,2022/2023,S1,03 May 2022,52.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30043,se102,Exam,63.7,2023-24,Sem 1,11/03/2023,81.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30062,BA1-02,Assignment,80.2,2024/2025,2,2024-03-30,86.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30033,ME101,assignment,40.2,2024/2025,S2,19 Apr 2022,68.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30055,ee101,Exam,46.1,2022/2023,Sem 1,2024-06-15,70.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30017,CS1-01,ASSIGNMENT,63.5,2023/2024,2,21/08/2023,55.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30064,EE102,CAT,,2022-2023,1,01/29/2025,82.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30018,ce101,Exam,75.1,2024/2025,S2,2025-04-30,75.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30009,CE2-02,exam,,2024/25,Sem 1,2022-12-05,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30013,CE102,Cat,,2024/2025,S1,2022-07-13,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30011,EE1-01,Exam,94.0,2022-2023,Sem 2,17 Dec 2022,80.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30008,TO101,EXAM,67.0,2023/2024,Sem 1,2023-08-29,84.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30035,TO1-02,Cat,76.8,2023/2024,Sem 2,2023-12-05,89.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30049,EE102 ,Assignment,75.9,2024/25,S1,21 Sep 2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30043,SE202,exam,79.7,2022-2023,S1,2025-04-28,52.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30042,CE201,assignment,71.9,2024/25,Sem 1,19/09/2024,71.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30057,NU1-01,Practical,86.4,2024/25,Sem 2,04/06/2023,59.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30037,AC202,ASSIGNMENT,77.7,2024/25,2,2022-28-05,87.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30046,CS101,EXAM,46.0,2022-2023,2,03 Mar 2022,51.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30045,SE1-01,Exam,,2024/25,2,2023-08-09,93.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30017,CS2-01,EXAM,31.7,2023-24,2,15 Feb 2023,84.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30046,cs102,Practical,78.1,2023-24,S2,10/10/2023,68.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30064,EE1-01,EXAM,93.5,2023/2024,Sem 2,2024-05-10,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30019,AC2-02,exam,67.1,2022-2023,S2,2025-02-19,84.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30059,CE102 ,Practical,63.7,2023-24,2,02/24/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30071,me101,CAT,61.6,2024/2025,S1,2022-08-26,99.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30054,ME201,Cat,,2023-24,S2,2025-06-10,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30027,BA102 ,assignment,48.8,2022-2023,Sem 2,20 Jan 2023,80.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30015,AG102,EXAM,28.0,2023/2024,S2,10/26/2024,54.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30037,AC1-02,Practical,65.7,2022/2023,1,2023-06-07,99.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30056,NU202 ,Assignment,60.9,2022/2023,Sem 2,2024-17-04,66.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30075,TO1-01,Exam,70.0,2022-2023,S1,2025-05-24,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30001,ac201,Practical,66.0,2022/2023,2,2025-10-02,85.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30063,to201,ASSIGNMENT,,2022/2023,Sem 1,07/04/2024,52.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30019,AC2-01,Practical,71.8,2024/25,S2,2025-02-07,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30032,EE201,exam,59.3,2022-2023,2,02/18/2025,53.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30002,BA2-02,Exam,111.5,2022/2023,Sem 1,06/20/2025,99.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30052,ac102,ASSIGNMENT,130.1,2024/25,1,07/12/2022,77.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30056,NU101,Practical,54.1,2024/2025,S2,11/07/2022,65.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30059,CE201,ASSIGNMENT,139.7,2024/2025,1,31 May 2024,98.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30070,CE102,exam,63.5,2022-2023,S1,2022-07-10,76.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30047,AG201,ASSIGNMENT,37.0,2023-24,S1,2024-23-09,54.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30012,ME102,CAT,68.7,2024/2025,2,2024-12-26,76.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30037,AC201 ,Cat,93.9,2024/25,2,2024-11-07,76.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30067,CE202,Assignment,54.1,2022-2023,Sem 1,2023-12-09,78.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30027,BA201 ,Practical,58.5,2024/2025,Sem 1,2022-08-07,99.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30006,SE101 ,CAT,8.2,2024/25,S1,30/08/2023,70.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30026,EE101,EXAM,63.0,2024/2025,S2,2025-24-06,66.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30030,EE202,assignment,78.9,2024/25,Sem 1,2022-05-16,93.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30026,EE2-02,Cat,90.7,2024/2025,S1,2025-02-25,69.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30027,ba202,Practical,124.3,2023/2024,Sem 2,05 Apr 2024,94.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30057,NU202,Assignment,104.0,2024/2025,2,13 Nov 2024,97.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30034,ac201,CAT,69.1,2022/2023,1,23/07/2024,71.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30063,TO202,exam,82.0,2022-2023,2,25/07/2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30013,CE2-01,Exam,65.4,2024/2025,S1,25 Mar 2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30030,EE201,EXAM,44.2,2022/2023,Sem 2,2023-07-17,65.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30003,AC202 ,Practical,69.8,2022/2023,S2,2022-12-31,54.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30013,CE202,EXAM,65.1,2024/25,Sem 2,08/18/2024,51.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30062,BA101 ,Cat,57.2,2024/2025,S2,2025-25-01,86.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30029,CE101 ,ASSIGNMENT,103.8,2023-24,S2,2023-11-16,94.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30050,ME2-02,Practical,64.1,2023/2024,Sem 1,05/12/2023,91.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30042,CE202 ,assignment,71.8,2023/2024,2,2025-19-05,82.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30054,me102,exam,64.4,2022/2023,Sem 2,12/24/2022,90.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30043,SE101,Practical,40.4,2023-24,1,2025-02-19,91.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30010,ac101,exam,62.7,2023-24,2,17/02/2023,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30023,BA202,Exam,73.1,2022/2023,Sem 1,2025-05-14,71.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30046,CS2-02,assignment,109.0,2023-24,Sem 2,17/03/2022,63.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30069,AG2-01,Practical,91.5,2023/2024,Sem 2,11/23/2023,51.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30068,ME102 ,Cat,,2022-2023,Sem 1,23/09/2024,88.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30078,CE1-02,ASSIGNMENT,52.6,2024/2025,Sem 2,2024-22-07,89.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30010,AC102 ,EXAM,68.5,2023-24,Sem 1,03/30/2022,81.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30062,BA1-02,Assignment,80.2,2024/2025,2,2024-03-30,86.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30078,CE1-01,Cat,66.1,2024/25,Sem 2,29/04/2023,79.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30032,EE2-02,assignment,142.8,2024/25,1,01 Feb 2023,85.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30067,CE102,ASSIGNMENT,64.5,2023-24,S2,2023-25-03,82.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30044,ag102,CAT,67.6,2023-24,1,21 Jan 2024,73.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30034,AC202,EXAM,76.6,2024/2025,S2,2022-12-06,71.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30064,EE201,Exam,65.1,2024/25,2,17 Jan 2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30047,AG1-01,CAT,82.5,2023/2024,Sem 2,2022-11-21,96.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30017,CS102,EXAM,70.1,2022/2023,S2,03/11/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30009,ce201,CAT,58.7,2022-2023,1,2022-08-07,97.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30031,ba201,Assignment,65.1,2023-24,S2,04/19/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30002,BA1-02,CAT,55.8,2024/2025,Sem 2,2022-06-10,91.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30072,ME2-01,EXAM,71.4,2023/2024,S1,07/31/2024,63.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30002,BA201,exam,,2024/25,1,2023-04-02,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30020,TO102,ASSIGNMENT,87.0,2023/2024,S2,2022-03-09,61.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30024,ce202,Practical,53.8,2023/2024,Sem 2,02/16/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30020,TO202 ,Exam,57.6,2023/2024,1,2024-15-09,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30038,EE101 ,assignment,,2024/2025,2,2022-11-21,79.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30044,ag202,Practical,51.6,2023-24,S2,2025-23-03,65.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30047,ag202,Assignment,40.6,2024/25,Sem 2,03/09/2022,55.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30066,me102,assignment,19.4,2023-24,Sem 2,2022-02-15,81.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30067,ce201,CAT,,2022-2023,1,2024-02-09,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30049,ee101,assignment,140.3,2022/2023,Sem 2,30/04/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30077,CE102,Cat,74.4,2023-24,2,2024-05-12,53.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30072,me102,EXAM,47.6,2022-2023,1,10/04/2023,69.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30035,TO101,ASSIGNMENT,52.0,2022-2023,S2,2023-04-03,88.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30077,CE1-01,ASSIGNMENT,50.0,2023-24,Sem 2,25 Aug 2023,71.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30045,SE1-02,CAT,67.0,2024/25,1,10/07/2024,94.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30075,TO202 ,EXAM,82.7,2022/2023,Sem 1,08 Apr 2022,64.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30015,AG101,ASSIGNMENT,71.3,2023/2024,S2,30/07/2024,51.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30080,ce102,CAT,85.5,2024/2025,Sem 2,10/02/2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30009,CE1-01,Assignment,67.6,2022-2023,Sem 2,2024-20-01,51.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30074,me102,assignment,67.9,2024/2025,1,13/05/2025,88.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30026,EE201,Exam,67.2,2023/2024,2,09/09/2022,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30022,BA201 ,Practical,144.9,2023-24,Sem 2,2022-04-20,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30079,BA201 ,ASSIGNMENT,67.8,2023/2024,Sem 2,24/08/2024,94.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30035,TO202,Practical,84.9,2023/2024,Sem 2,07 May 2022,66.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30004,ba101,Practical,,2023/2024,Sem 1,2024-01-31,77.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30051,CE2-01,Practical,61.7,2023/2024,1,2023-12-01,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30016,ag101,exam,106.8,2022/2023,1,18 Feb 2023,96.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30033,ME1-02,ASSIGNMENT,88.5,2023-24,S1,2023-04-20,95.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30022,BA1-01,assignment,42.3,2023/2024,S1,02/03/2024,79.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30017,cs202,exam,66.8,2022/2023,1,2023-04-05,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30043,SE201,CAT,91.6,2022/2023,S2,2023-12-07,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30019,ac102,exam,48.6,2022/2023,2,2024-02-04,50.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30012,ME202,EXAM,39.5,2024/25,2,26/05/2022,64.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30030,EE101,Exam,78.0,2023/2024,Sem 1,2023-10-10,75.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30006,SE202,EXAM,-10.5,2023/2024,Sem 2,11/10/2023,57.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30025,BA201 ,CAT,38.5,2022/2023,Sem 1,2024-09-01,85.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30068,ME101 ,Exam,39.5,2024/2025,1,07/27/2024,71.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30008,TO1-02,Cat,50.9,2023-24,1,2024-20-06,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30059,CE2-02,EXAM,51.4,2023/2024,2,2025-06-14,89.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30052,AC202,EXAM,66.6,2022/2023,S2,24 Oct 2022,64.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30075,TO2-01,assignment,96.7,2023-24,2,02/12/2022,95.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30034,ac102,Cat,53.5,2023/2024,Sem 2,2025-03-30,86.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30025,BA101 ,Cat,88.8,2023-24,S1,15 Feb 2023,99.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30031,BA1-02,CAT,61.5,2022-2023,S2,2023-06-14,67.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30068,ME2-01,ASSIGNMENT,102.3,2022-2023,Sem 1,2024-05-08,71.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30021,ag201,Assignment,78.6,2024/2025,S1,2023-19-12,81.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30054,ME2-02,Practical,,2022-2023,Sem 2,06/07/2023,70.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30023,BA1-01,Practical,32.3,2023-24,2,2024-08-22,66.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30005,CE202,Cat,34.9,2024/25,S1,2024-19-03,89.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30019,AC1-01,exam,74.0,2022-2023,S2,03/31/2025,90.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30004,BA2-01,exam,53.5,2022/2023,Sem 2,2022-05-19,82.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30057,nu201,exam,84.0,2024/25,S1,2023-01-01,68.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30027,BA101,exam,67.1,2022/2023,S2,11/30/2023,92.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30066,ME202 ,EXAM,74.4,2024/2025,S1,2023-01-06,77.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30077,CE201 ,ASSIGNMENT,71.2,2022/2023,S1,2022-10-27,55.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30036,TO202,CAT,88.6,2022-2023,2,2022-01-20,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30029,CE2-02,Exam,79.2,2022/2023,1,2022-05-13,69.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30058,to102,Cat,77.6,2022/2023,1,2024-02-17,82.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30039,TO2-01,EXAM,48.2,2023/2024,Sem 1,02/01/2022,79.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30016,ag202,CAT,80.1,2024/25,1,02/04/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30041,CE1-02,EXAM,53.8,2024/2025,Sem 1,22 Oct 2022,68.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30040,nu102,exam,57.7,2024/2025,1,03/09/2023,94.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30060,ME101,Assignment,60.8,2023-24,S2,14 Dec 2022,95.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30070,ce101,assignment,71.3,2023-24,S1,24 Oct 2024,75.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30011,ee201,Practical,71.4,2023-24,S2,14 Nov 2024,72.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30034,AC202,EXAM,76.6,2024/2025,S2,2022-12-06,71.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30057,NU1-02,Cat,91.0,2022/2023,1,14/08/2022,96.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30053,EE202 ,CAT,56.7,2022-2023,Sem 2,2024-02-21,50.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30079,BA1-01,assignment,69.1,2022-2023,1,18 Sep 2023,87.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30024,CE201,CAT,82.3,2024/25,Sem 2,11/25/2023,87.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30053,EE102 ,CAT,48.0,2022-2023,S1,2025-04-11,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30080,CE201,CAT,49.3,2023/2024,Sem 1,14/08/2022,69.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30065,CS1-01,Cat,,2024/2025,2,07/08/2022,59.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30037,AC101,CAT,,2022/2023,S1,08/08/2022,73.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30053,ee201,Cat,37.6,2024/25,Sem 2,2023-24-05,78.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30028,NU102,EXAM,67.9,2024/2025,2,08 Aug 2023,51.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30065,CS2-02,CAT,75.2,2022/2023,S2,2024-02-20,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30004,ba202,Exam,64.0,2024/2025,S2,04 Apr 2025,96.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30010,AC201,Practical,67.9,2024/25,Sem 2,2024-06-24,92.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30067,CE101 ,CAT,75.7,2024/2025,2,01/14/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30058,TO2-01,EXAM,60.2,2023/2024,S1,2024-29-09,83.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30055,ee102,exam,88.8,2024/25,Sem 1,11/02/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30071,ME2-01,assignment,36.3,2022/2023,S1,23 Nov 2023,89.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30048,CE2-02,CAT,100.8,2024/25,S2,23 Nov 2024,59.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30044,AG201 ,Exam,50.6,2023/2024,S1,2023-02-11,93.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30038,ee202,EXAM,60.4,2023/2024,Sem 1,27 Jun 2022,77.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30069,AG2-02,CAT,28.7,2023-24,1,22 Nov 2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30051,ce101,assignment,84.7,2023-24,2,2023-22-07,100.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30063,TO1-01,ASSIGNMENT,34.1,2022/2023,S1,2022-11-11,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30061,CE2-02,exam,61.7,2022-2023,1,12/03/2023,96.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30011,EE2-02,CAT,,2024/2025,S1,22 Jan 2025,89.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30060,ME201,CAT,,2024/25,2,2024-02-05,85.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30049,EE201,Cat,19.2,2023/2024,S2,11/07/2023,75.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30025,ba102,Cat,39.6,2024/25,Sem 1,09/04/2024,91.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30001,AC101,Practical,,2024/2025,Sem 2,06/02/2022,68.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30016,AG201 ,EXAM,74.1,2022-2023,1,12/01/2024,59.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30005,ce101,Cat,58.6,2022-2023,Sem 2,06/27/2023,68.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30076,EE101,assignment,37.1,2023/2024,S2,07/23/2024,77.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30014,CE2-01,EXAM,90.1,2022/2023,Sem 2,31/03/2023,78.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30058,TO2-02,EXAM,-6.1,2022/2023,1,18 Feb 2022,97.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30053,EE1-01,Assignment,83.2,2024/25,1,24/12/2023,51.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30076,ee201,EXAM,67.7,2023-24,S1,13 Feb 2025,96.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30070,CE201 ,Assignment,55.7,2022-2023,1,2022-05-01,78.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30055,ee201,Exam,88.9,2024/2025,Sem 1,04/05/2025,89.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30028,NU202,Practical,78.9,2023/2024,2,20 Jan 2022,75.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30008,to202,ASSIGNMENT,,2023/2024,S1,02 Feb 2025,69.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30021,AG102 ,assignment,69.6,2023/2024,Sem 1,01/08/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30066,ME101,ASSIGNMENT,139.5,2022-2023,2,2024-06-10,70.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30015,AG201 ,assignment,78.3,2023-24,S2,10/08/2023,83.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30069,AG101,Cat,74.6,2023/2024,Sem 2,2022-21-11,63.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30078,ce201,Exam,71.1,2024/25,Sem 2,2024-24-08,76.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30003,ac102,CAT,96.8,2024/25,1,22/05/2023,53.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30034,AC101 ,Cat,70.1,2022/2023,1,15/07/2022,77.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30048,CE101,Exam,73.6,2022-2023,2,09/15/2023,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30023,BA201 ,exam,106.6,2022-2023,1,18 Oct 2024,90.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30054,ME101 ,Cat,85.9,2024/25,Sem 1,14 Apr 2023,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30041,CE1-01,Assignment,48.0,2023/2024,2,2023-12-13,92.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30075,TO1-02,Cat,,2023/2024,2,2025-01-06,57.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30074,me202,exam,,2024/25,1,09 Mar 2025,94.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30042,ce101,assignment,73.0,2023-24,S1,2024-25-02,80.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30022,BA1-02,exam,39.9,2023/2024,Sem 1,01/04/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30044,AG1-01,ASSIGNMENT,100.5,2022-2023,Sem 1,15 Aug 2022,67.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30051,CE2-02,assignment,69.3,2024/25,2,2024-04-09,62.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30028,NU1-01,Exam,110.1,2022-2023,S2,2023-20-06,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30080,CE2-02,ASSIGNMENT,149.2,2022-2023,S1,17 May 2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30033,ME202 ,Practical,89.8,2023/2024,S1,2024-03-20,78.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30015,AG2-02,Practical,59.0,2022-2023,Sem 2,2022-12-16,72.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30038,EE1-02,Practical,73.3,2023/2024,1,2023-13-06,69.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30063,to102,Cat,43.9,2023-24,Sem 1,02/07/2025,94.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30014,CE102,exam,108.0,2024/25,S1,2024-31-07,85.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30041,CE2-02,exam,65.3,2022/2023,S1,2025-04-09,95.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30042,CE1-02,Assignment,31.5,2024/2025,S2,2024-03-05,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30007,ce201,Assignment,38.5,2023/2024,Sem 2,2023-03-09,96.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30060,ME202 ,EXAM,89.8,2024/2025,S1,03/05/2022,78.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30006,SE1-02,assignment,62.4,2024/25,S2,2024-25-05,80.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30073,CE102 ,CAT,53.3,2022-2023,Sem 1,2024-06-28,76.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30079,BA1-02,EXAM,53.5,2024/25,Sem 2,2022-12-11,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30036,TO102 ,CAT,84.0,2022/2023,S2,21 Jun 2023,56.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30012,ME101 ,assignment,61.3,2023-24,Sem 1,03/05/2022,88.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30051,CE102,Assignment,56.3,2023/2024,Sem 1,2022-27-04,71.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30005,CE201,Practical,68.9,2022-2023,S1,2024-27-07,54.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30064,ee202,CAT,58.7,2023-24,Sem 1,25 Apr 2023,90.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30040,NU2-02,assignment,85.2,2024/25,Sem 1,24/02/2023,92.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30073,CE101 ,EXAM,75.8,2023/2024,S2,01/08/2023,83.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30074,ME1-01,Cat,63.8,2023-24,Sem 2,2022-11-07,57.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30076,ee102,Practical,68.3,2024/25,Sem 2,08/01/2023,61.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30023,BA102 ,Assignment,53.2,2022/2023,2,2024-09-26,73.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30040,NU101,ASSIGNMENT,45.1,2023-24,1,25/11/2023,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30030,EE102 ,ASSIGNMENT,,2024/25,S2,02/23/2022,81.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30062,BA201,EXAM,73.3,2022-2023,1,2024-07-01,95.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30024,ce202,Practical,53.8,2023/2024,Sem 2,02/16/2025,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30008,TO201,Practical,63.0,2022-2023,2,2023-18-08,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30072,me202,Cat,55.5,2024/25,Sem 2,2023-08-23,90.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30076,EE202,CAT,55.1,2022/2023,Sem 2,2023-03-25,50.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30073,CE201,ASSIGNMENT,67.5,2023-24,1,2023-01-12,61.2,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30036,TO201,exam,75.3,2024/25,S2,13/10/2022,98.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30018,ce201,assignment,,2022-2023,S1,13 Sep 2022,83.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30007,CE102 ,CAT,70.0,2023-24,S1,2022-09-05,83.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30047,AG1-01,CAT,82.5,2023/2024,Sem 2,2022-11-21,96.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30068,ME202,CAT,-18.1,2024/25,S2,04/02/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30004,ba102,ASSIGNMENT,91.5,2024/2025,S2,2024-25-08,68.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30056,NU201,exam,80.5,2023/2024,S2,23 Mar 2025,62.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30036,TO101 ,assignment,66.4,2023-24,1,30/12/2024,80.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30025,BA2-02,Practical,58.4,2023/2024,Sem 2,2023-30-04,61.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30052,AC1-01,assignment,38.2,2023/2024,Sem 1,06/12/2022,94.8,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30032,ee102,Exam,41.1,2022-2023,Sem 1,02/05/2025,66.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30014,CE1-01,Practical,59.3,2024/25,2,08/22/2024,78.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30002,BA101 ,Assignment,78.8,2022/2023,2,2025-03-05,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30007,CE2-02,EXAM,74.2,2022/2023,S1,28 Jun 2024,56.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30024,ce102,exam,,2022-2023,2,04/28/2022,57.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30060,ME1-02,Practical,47.2,2024/2025,Sem 1,2023-07-14,89.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30061,CE1-01,EXAM,52.2,2024/25,Sem 2,06/03/2025,83.3,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30071,ME102,EXAM,99.7,2022-2023,Sem 2,2025-03-09,75.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30066,ME201 ,Assignment,60.0,2023-24,S2,2024-02-03,78.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30071,ME2-02,ASSIGNMENT,54.1,2024/25,S2,18/09/2023,64.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30010,AC202 ,Assignment,48.9,2022-2023,Sem 1,08/05/2022,88.1,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30031,BA202,Practical,34.7,2023-24,S2,05/06/2024,,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30028,nu201,Exam,128.8,2023-24,S1,24 May 2022,87.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30016,AG102,Exam,71.0,2022-2023,Sem 2,2024-15-04,53.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30010,ac101,exam,62.7,2023-24,2,17/02/2023,66.9,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30032,EE1-01,assignment,50.9,2023/2024,Sem 2,22 Nov 2024,57.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30007,CE1-01,Exam,66.8,2022/2023,S1,08/18/2024,74.6,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30078,ce202,EXAM,54.8,2022/2023,Sem 2,2024-02-04,62.0,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30006,SE201 ,Assignment,61.6,2023-24,S1,2024-19-12,66.5,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30038,EE201 ,Assignment,104.0,2022/2023,1,10/24/2022,69.7,CAM003,Musanze,assessments_musanze.csv,2026-02-19
+RP30065,CS201 ,Cat,76.4,2023/2024,S1,07/19/2024,76.4,CAM003,Musanze,assessments_musanze.csv,2026-02-19

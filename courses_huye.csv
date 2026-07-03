@@ -1,0 +1,61 @@
+Course_Code,Course_Title,Program,Credits,Semester,Level,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+se101,Intro to Programming,Software Engineering,5,1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+SE-102,Web Development Basics,Soft. Eng,5,Sem 2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+SE201 ,Database Systems,Soft. Eng,5,2,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+SE2-02,Software Design,Soft. Eng,-1,Semester 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+SE3-01,Mobile Development,Soft. Eng,3,Sem 1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+se302,Cloud Computing,Soft. Eng,3,S1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+CE1-01,Engineering Maths,CIVIL ENGINEERING,,1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+CE-102,Structural Analysis,CIVIL ENGINEERING,3,S2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+CE201,Fluid Mechanics,CIVIL ENGINEERING,4,1,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+CE202 ,Geotechnics,civil engg,4,Sem 1,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+CE3-01,Transportation Eng  ,CIVIL ENGINEERING,three,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+CE-302,Environmental Eng,civil engg,3,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+BA101 ,Principles of Management,BBA,,Semester 1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+ba102,Marketing Fundamentals,business administration,-1,Semester 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+ba201,Financial Accounting,Business Admin,5,Semester 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+BA2-02,Business Statistics,BBA,4,1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+ba301,Strategic Management,BBA,three,S2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+BA3-02,Human Resources,BBA,3,S1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+nu101,Anatomy & Physiology,nursing,5,Semester 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+NU1-02,Pharmacology,nursing,4,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+NU201,Clinical Nursing,NURSING,3,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+NU202,Mental Health,nursing,,S2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+nu301,Community Health,Nursing,3,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+NU302 ,Obstetrics,Nursing,3,S2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+AG101,Crop Science,agricultural,3,1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+AG102,Animal Science  ,Agriculture,-1,S1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+AG201 ,Soil Science,Agric,,S1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+AG202,Agribusiness,agricultural,3,Sem 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+ag301,Food Processing,Agric,three,2,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+AG302 ,Irrigation,agricultural,3,Sem 2,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+ee101,Circuit Theory,Electrical Engineering,4,S2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+ee102,Digital Electronics,Electrical Engineering,-1,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+EE201,Power Systems,Electrical Eng.,three,1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+EE202,Control Systems,EEng,4,Sem 2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+EE-301,Telecommunications,EEng,,2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+EE3-02,Renewable Energy,Electrical Engineering,-1,Sem 1,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+CS101,Intro to CS,Comp Science,3,Sem 2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+CS102 ,Algorithms,Comp Science,,Sem 1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+CS201,Operating Systems,computer science,3,Semester 1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+cs202,Computer Networks,computer science,3,1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+CS301 ,Artificial Intelligence,computer science,3,Semester 1,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+CS302,Cybersecurity,computer science,4,Sem 2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+AC-101,Financial Accounting I,Acctg,three,S2,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+AC102 ,Cost Accounting,Accountng,three,Semester 1,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+AC2-01,Taxation,Accounting,,1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+AC202 ,Audit & Assurance,ACCOUNTING,-1,Sem 2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+AC3-01,Advanced Accounting,Accounting,5,S2,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+AC3-02,Public Finance,Accounting,,Semester 1,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+TO1-01,Tourism Principles,Tour & Hospitality,4,2,Level 3,CAM001,Huye,courses_huye.csv,2026-02-19
+TO1-02,Hospitality Management,tourism,-1,Semester 1,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+TO2-01,Travel Operations,TOURISM,4,S2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+to202,Event Management,TOURISM,three,Semester 1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+TO301,Eco-tourism,Tour & Hospitality,-1,1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+TO-302,Tour Guiding,Tour & Hospitality,,Sem 2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+me101,Engineering Drawing,Mech. Eng,3,Semester 1,Level 6,CAM001,Huye,courses_huye.csv,2026-02-19
+ME-102,Thermodynamics,Mech. Eng,5,Sem 2,Level 5,CAM001,Huye,courses_huye.csv,2026-02-19
+ME201,Fluid Power,ME,5,2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+ME202,Manufacturing Processes,Mechanical Engineering,4,2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+ME-301,Machine Design,ME,3,Sem 2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19
+ME302,Maintenance Eng,mech engineering,4,S2,Level 4,CAM001,Huye,courses_huye.csv,2026-02-19

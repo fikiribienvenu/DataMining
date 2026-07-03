@@ -1,0 +1,86 @@
+Student_ID,Full_Name,Gender,Date_of_Birth,Phone,Email,Program,Level,Intake_Year,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+RP20079,Bizimana Uwimana,female,,0723-386-559,bizimana.uwimana@rp.ac.rw,Business Admin,Level 6,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20001,Iradukunda Ndagijimana  ,male,1996-28-08,0767 275 208,iradukunda.ndagijimana@rp.ac.rw,BBA,L3,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20069,Gasana Ndagijimana,M,14 Mar 1997,0783999219,gasana.ndagijimana@rp.ac.rw,Electrical Engineering,Level 6,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20023,Rukundo Mugisha,female,20 Jun 2001,0769-083-572,rukundo.mugisha@rp.ac.rw,ACCOUNTING,L3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20013,Rukundo   ndagijimana,Male,10/02/1999,+250786638361,rukundo.ndagijimana@rp.ac.rw,Electrical Eng.,Level 5,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20061,rukundo@# mugisha,,2002-30-11,0790 705 626,rukundo@#.mugisha@rp.ac.rw,Elec. Eng,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20011,Ndayisaba   Niyomukiza  ,,04/05/2000,,ndayisaba.niyomukiza@rp.ac.rw,Tourism,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20019,Rukundo hakizimana,,2001-17-08,+250780902559,rukundo.hakizimana@rp.ac.rw,business administration,L4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20005,NDAYISABA Umubyeyi,Male,1998-27-05,0761-064-628,ndayisaba.umubyeyi@rp.ac.rw,Elec. Eng,L5,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20067,Iradukunda Sebazungu,female,,,iradukunda.sebazungu@rp.ac.rw,Nursng,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20041,Uwera Ndagijimana@#,F,1998-04-05,0743864908,uwera.ndagijimana@#@rp.ac.rw,Nursing,L5,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20048,Tuyishime Gashumba@#,Female,30 Sep 2002,0767 433 800,tuyishime.gashumba@#@rp.ac.rw,EEng,Level 5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20036,Kayitesi Kamanzi,Female,,0774 276 170,kayitesi.kamanzi@rp.ac.rw,nursing,LEVEL 3,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20073,Habimana Mugisha,female,,,habimana.mugisha@rp.ac.rw,Nursing,L5,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20056,Kayitesi Uwimana,Male,06 Feb 1996,+250782737158,kayitesi.uwimana@rp.ac.rw,business administration,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20055,Ishimwe Mugisha,Female,1998-05-05,+250789893544,ishimwe.mugisha@rp.ac.rw,Soft. Eng,Level 6,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20034,Bizimana Ndagijimana,M,1995-10-27,0759 900 489,bizimana.ndagijimana@rp.ac.rw,Accountng,L4,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20078,G@hire Umubyeyi,M,05/02/1995,0783-230-241,g@hire.umubyeyi@rp.ac.rw,Business Administration,Level 4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20043,Iradukunda Niyomukiza,,2002-21-07,,iradukunda.niyomukiza@rp.ac.rw,Accountng,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20050,Rukundo   Niyomukiza@#,,01/21/1999,0712552137,rukundo.niyomukiza@#@rp.ac.rw,SW Engineering,LEVEL 3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20012,Bizimana Uwim@n@,M,01/07/1996,0793-891-190,bizimana.uwim@n@@rp.ac.rw,Business Administration,L3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20031,Iradukunda Gashumba,F,12/12/1995,0730 089 317,iradukunda.gashumba@rp.ac.rw,Business Admin,Level 5,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20040,Nshimiyimana UMUBYEYI,F,14 Feb 1999,0761659266,nshimiyimana.umubyeyi@rp.ac.rw,Tourism,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20029,Bizimana Kamanzi,Male,2003-08-07,0776 561 248,bizimana.kamanzi@rp.ac.rw,tourism,L4,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20010,MANZI Nsanzimana,Male,1996-12-06,0723423216,,Accountng,LEVEL 3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20065,Ingabire Kamanzi  ,,14 Sep 2001,+250788402891,ingabire.kamanzi@rp.ac.rw,NURSING,Level 5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20006,Rukundo Gashumba,,,0771 462 730,rukundo.gashumba@rp.ac.rw,Accountng,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20046,Kayitesi   Nzabahimana,M,,0789 973 080,kayitesi.nzabahimana@rp.ac.rw,Nursng,L3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20032,Uwineza Umubyeyi,,1996-11-27,+250787713334,uwineza.umubyeyi@rp.ac.rw,software engineering,Level 6,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20035,Rukundo   Kamanzi,female,21/10/1998,0715 027 456,rukundo.kamanzi@rp.ac.rw,Acctg,L3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20045,Uwera Nzabahimana,F,,0727 770 793,uwera.nzabahimana@rp.ac.rw,ACCOUNTING,L5,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20075,mukamana ntirenganya,M,1997-01-31,0754 982 274,mukamana.ntirenganya@rp.ac.rw,Nursng,Level 3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20017,Mutoni Bizimungu,female,1998-05-25,0773477848,mutoni.bizimungu@rp.ac.rw,Business Admin,Level 3,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20066,Rukundo Sebazungu,female,08/25/2002,+250785537950,,Accountng,Level 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20008,Nshimiyimana Nzabahimana,Female,2003-08-06,0744-518-952,nshimiyimana.nzabahimana@rp.ac.rw,ACCOUNTING,L4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20070,G@s@n@ Nzabahimana  ,,20 Aug 2002,0705 664 187,g@s@n@.nzabahimana@rp.ac.rw,tourism,Level 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20057,Ndayisaba Ndagijimana,F,29/10/1996,0781377028,ndayisaba.ndagijimana@rp.ac.rw,Nursng,L5,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20020,Ndayisaba Nzabahimana,,2001-08-24,0708 507 698,,EEng,LEVEL 3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20071,Uwera   Sebazungu,male,01/22/1995,0736133254,,NURSING,L5,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20026,Manzi sebazungu,male,1997-24-08,+250788471391,manzi.sebazungu@rp.ac.rw,TOURISM,Level 6,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20054,Rukundo Ndagijimana,male,1997-05-25,0700894346,rukundo.ndagijimana@rp.ac.rw,EEng,L4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20014,Manzi Hakizimana,female,07/15/2000,0773 864 631,manzi.hakizimana@rp.ac.rw,software engineering,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20062,Niyonzima NTIRENGANYA,Male,23 Sep 1996,0700 461 526,niyonzima.ntirenganya@rp.ac.rw,Business Administration,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20004,Kayitesi Hakizimana,M,,0747-813-767,kayitesi.hakizimana@rp.ac.rw,tourism,L5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20018,Niyonzima Habimana,,1995-05-28,+250782762467,niyonzima.habimana@rp.ac.rw,Nursng,LEVEL 3,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20039,Uwimana Ntirenganya,M,19 Feb 2001,0761032664,uwimana.ntirenganya@rp.ac.rw,Software Engineering,L5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20009,Tuyishime Sebazungu,male,25/09/1996,0788816711,tuyishime.sebazungu@rp.ac.rw,SW Engineering,L3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20068,Niyonzima Gashumba,M,1999-05-04,0730-453-194,niyonzima.gashumba@rp.ac.rw,Accountng,L4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20007,Manzi Umubyeyi,male,,0790 257 252,manzi.umubyeyi@rp.ac.rw,business administration,L4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20037,TUYISHIME Ndagijimana,Female,01/19/1996,0799390892,tuyishime.ndagijimana@rp.ac.rw,software engineering,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20077,Uwimana Sebazungu  ,,25/03/2000,0763620501,uwimana.sebazungu@rp.ac.rw,Elec. Eng,Level 5,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20063,Bizimana Umubyeyi,F,,,bizimana.umubyeyi@rp.ac.rw,Nursng,Level 3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20051,Nshimiyimana Niyomukiza,,17/01/1999,0726-667-850,nshimiyimana.niyomukiza@rp.ac.rw,Tour & Hospitality,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20047,Ndayisaba Niyomukiza,female,2000-01-11,+250783839597,ndayisaba.niyomukiza@rp.ac.rw,tourism,L4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20035,rukundo   kamanzi,female,21/10/1998,0715 027 456,rukundo.kamanzi@rp.ac.rw,Acctg,L3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20016,Muhire Twagirayezu,F,1998-29-12,0771147732,muhire.twagirayezu@rp.ac.rw,Tour & Hospitality,Level 4,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20028,Ingabire   Ndagijimana,female,11/02/1997,0718376064,ingabire.ndagijimana@rp.ac.rw,SW Engineering,Level 6,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20042,Niyonzima Ndagijimana,,1997-09-11,+250782601645,niyonzima.ndagijimana@rp.ac.rw,BBA,L3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20059,Uwimana Umubyeyi,Female,2003-06-10,0777-251-996,uwimana.umubyeyi@rp.ac.rw,NURSING,L4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20027,BIZIMANA Kamanzi,male,1999-31-07,0758 673 425,bizimana.kamanzi@rp.ac.rw,business administration,Level 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20049,Ishimwe   Niyomukiza,M,09 May 1996,0784289107,ishimwe.niyomukiza@rp.ac.rw,SW Engineering,Level 4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20025,Iradukunda Mugisha,Male,24 Mar 2002,,iradukunda.mugisha@rp.ac.rw,Business Admin,Level 4,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20044,Uwineza Ndagijimana,female,2001-08-12,0741220310,uwineza.ndagijimana@rp.ac.rw,NURSING,Level 5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20064,rukundo nzabahimana,female,01 Jun 1998,0725823868,,ACCOUNTING,LEVEL 3,1899,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20076,Muhire kamanzi,Female,25/09/1999,+250787795995,muhire.kamanzi@rp.ac.rw,Accounting,Level 4,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20058,Niyonzima Ntirenganya  ,F,,0796044327,niyonzima.ntirenganya@rp.ac.rw,Electrical Engineering,Level 4,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20033,Bizimana Ntirenganya,,08/01/1997,0773 597 107,bizimana.ntirenganya@rp.ac.rw,Electrical Eng.,L5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20062,niyonzima ntirenganya,Male,23 Sep 1996,0700 461 526,niyonzima.ntirenganya@rp.ac.rw,Business Administration,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20060,Uwimana Sebazungu,,1996-09-11,0718-139-890,uwimana.sebazungu@rp.ac.rw,Business Administration,Level 3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20064,Rukundo NZABAHIMANA,female,01 Jun 1998,0725823868,,ACCOUNTING,LEVEL 3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20074,Ingabire Uwimana,male,01 Feb 2000,0707859311,ingabire.uwimana@rp.ac.rw,Tourism,Level 6,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20038,Niyonzima Mugisha,Female,,0777 490 509,niyonzima.mugisha@rp.ac.rw,Tourism,Level 5,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20030,Mutoni Nzabahimana,female,2003-11-15,+250781238296,mutoni.nzabahimana@rp.ac.rw,Tour & Hospitality,Level 5,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20002,Nshimiyimana Twagirayezu,Male,20 Dec 2003,0728 140 693,nshimiyimana.twagirayezu@rp.ac.rw,ACCOUNTING,Level 3,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20053,Uwineza Ndagijimana,male,1998-11-10,0767-389-975,uwineza.ndagijimana@rp.ac.rw,BBA,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20022,Muhire Uwimana,male,2001-08-21,+250781484685,muhire.uwimana@rp.ac.rw,Software Engineering,LEVEL 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20003,Bizimana Uwimana,female,1995-04-03,,bizimana.uwimana@rp.ac.rw,Business Admin,Level 6,2023,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20024,Ndayisaba Gashumba,M,08/17/1999,+250783123034,ndayisaba.gashumba@rp.ac.rw,SW Engineering,Level 3,2021,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20080,Rukundo Kamanzi,Female,1996-01-06,+250789128685,rukundo.kamanzi@rp.ac.rw,software engineering,L4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20075,Mukamana Ntirenganya,M,1997-01-31,0754 982 274,mukamana.ntirenganya@rp.ac.rw,Nursng,Level 3,1899,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20021,Mutoni Bizimungu,male,23/06/2000,0729-456-371,mutoni.bizimungu@rp.ac.rw,Business Administration,Level 3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20061,Rukundo@# Mugisha,,2002-30-11,0790 705 626,rukundo@#.mugisha@rp.ac.rw,Elec. Eng,Level 4,2020,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20072,Mutoni Nzabahimana,,03/17/1996,0719971791,mutoni.nzabahimana@rp.ac.rw,Business Admin,L5,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20015,Niyonzima Hakizimana,female,1996-10-08,+250781535396,niyonzima.hakizimana@rp.ac.rw,Software Engineering,L3,2022,CAM002,Kigali,students_kigali.csv,2026-02-19
+RP20052,Kayitesi Twagirayezu@#,Female,2003-07-07,,kayitesi.twagirayezu@#@rp.ac.rw,Soft. Eng,L3,1899,CAM002,Kigali,students_kigali.csv,2026-02-19

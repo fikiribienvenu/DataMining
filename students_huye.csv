@@ -1,0 +1,86 @@
+Student_ID,Full_Name,Gender,Date_of_Birth,Phone,Email,Program,Level,Intake_Year,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+RP10079,Nshimiyimana Twagirayezu,F,2000-02-01,0759255562,nshimiyimana.twagirayezu@rp.ac.rw,ME,LEVEL 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10001,Niyonzima Sebazungu,male,1995-05-11,0786 379 402,niyonzima.sebazungu@rp.ac.rw,computer science,Level 6,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10069,manzi Hakizimana,M,1999-05-19,,manzi.hakizimana@rp.ac.rw,Computer Science,L4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10023,Gasana Gashumba,M,11 Jan 2002,+250788122362,gasana.gashumba@rp.ac.rw,computer science,LEVEL 3,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10013,Bizimana Habimana,,14 Jul 2002,,bizimana.habimana@rp.ac.rw,Mech. Eng,Level 4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10007,nshimiyimana uwimana,male,2003-03-17,0778-248-963,nshimiyimana.uwimana@rp.ac.rw,Civil Engineering,L5,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10011,Iradukunda Bizimungu,F,1999-29-09,0709-805-009,,ME,Level 4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10019,Kayitesi HAKIZIMANA,male,1997-11-09,0735 615 951,kayitesi.hakizimana@rp.ac.rw,Comp Science,L4,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10005,Iradukunda Bizimungu,male,2001-06-09,,iradukunda.bizimungu@rp.ac.rw,mech engineering,L3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10067,Uwera   sebazungu,,2003-11-16,+250787790104,uwera.sebazungu@rp.ac.rw,EEng,L3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10041,Ishimwe Mugisha,female,11/03/1995,,ishimwe.mugisha@rp.ac.rw,Mech. Eng,L5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10048,NDAYISABA Mugisha,Female,1996-04-20,0786 926 179,,agricultural,L4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10036,Gasana Twagirayezu,,1998-13-02,,gasana.twagirayezu@rp.ac.rw,mech engineering,L4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10073,Ishimwe Nzabahimana@#,,,0755 690 927,ishimwe.nzabahimana@#@rp.ac.rw,Civil Eng,Level 4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10056,Ishimwe Bizimungu,Male,1998-30-06,0701 476 797,ishimwe.bizimungu@rp.ac.rw,software engineering,Level 4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10055,Gasana   Ntirenganya,male,1998-12-08,,gasana.ntirenganya@rp.ac.rw,AGRICULTURE,Level 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10034,Habimana@# Bizimungu,M,1998-04-07,0734 936 183,habimana@#.bizimungu@rp.ac.rw,computer science,Level 4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10078,Nshimiyimana Niyomukiza,male,,+250781094396,nshimiyimana.niyomukiza@rp.ac.rw,SW Engineering,L3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10043,Ndayisaba Tw@gir@yezu,F,2001-01-11,0774740748,ndayisaba.tw@gir@yezu@rp.ac.rw,Software Engineering,L4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10050,Bizimana Uwimana,male,09/02/1998,0702 053 950,,Software Engineering,L5,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10012,iradukunda Niyomukiza,male,,,iradukunda.niyomukiza@rp.ac.rw,Soft. Eng,L4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10031,Nshimiyimana Niyomukiza,female,01/05/2003,0789 413 435,,Agriculture,Level 5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10040,Tuyishime Hakizimana,Female,11/08/1998,0757 662 702,tuyishime.hakizimana@rp.ac.rw,mech engineering,LEVEL 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10029,Uwera Niyomukiza,M,,0727354549,uwera.niyomukiza@rp.ac.rw,Mech. Eng,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10010,Niyonzima Uwimana,Male,21/01/1997,+250788108013,niyonzima.uwimana@rp.ac.rw,Soft. Eng,L5,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10065,Ingabire Ndagijimana,Female,21 Jun 1998,0777-468-862,ingabire.ndagijimana@rp.ac.rw,SW Engineering,Level 3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10006,KAYITESI Bizimungu@#,,2000-12-08,0789 325 288,kayitesi.bizimungu@#@rp.ac.rw,CIVIL ENGINEERING,Level 4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10046,Ishimwe Gashumba@#,Male,2003-05-16,+250786851604,ishimwe.gashumba@#@rp.ac.rw,ME,L3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10032,Uwimana Hakizimana,F,1996-25-02,0704711671,uwimana.hakizimana@rp.ac.rw,Soft. Eng,L3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10035,Iradukunda Umubyeyi,M,12/04/1999,0719-065-940,iradukunda.umubyeyi@rp.ac.rw,CS,Level 3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10045,Manzi Uwimana,Male,2002-01-17,0795-214-562,manzi.uwimana@rp.ac.rw,Elec. Eng,L4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10064,tuyishime kamanzi@#,,2000-10-09,0729622292,tuyishime.kamanzi@#@rp.ac.rw,Agriculture,Level 6,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10017,Niyonzima Hakizimana,Male,27/08/1997,0763-421-607,niyonzima.hakizimana@rp.ac.rw,Mech. Eng,LEVEL 3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10066,Tuyishime Hakizimana,F,1998-03-13,0761 375 060,tuyishime.hakizimana@rp.ac.rw,Electrical Engineering,Level 4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10008,Manzi Hakizimana,male,1995-20-09,,manzi.hakizimana@rp.ac.rw,SW Engineering,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10070,Niyonzima Ndagijimana,female,14/12/1998,0722170430,niyonzima.ndagijimana@rp.ac.rw,Software Engineering,L3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10057,NDAYISABA Nzabahimana,Female,1995-06-07,0724-451-076,ndayisaba.nzabahimana@rp.ac.rw,ME,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10020,Nshimiyimana Uwimana,Male,26 Nov 2001,0799-577-738,nshimiyimana.uwimana@rp.ac.rw,Mech. Eng,L3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10071,Uwineza Hakizimana,M,1998-03-17,0766 765 277,uwineza.hakizimana@rp.ac.rw,Civil Eng,L5,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10026,Habimana Ndagijimana,Male,2002-04-16,0730-923-271,habimana.ndagijimana@rp.ac.rw,Agric,L3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10054,Niyonzima Gashumba,male,03/24/1998,+250783158514,niyonzima.gashumba@rp.ac.rw,Mechanical Engineering,Level 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10014,Rukundo NTIRENGANYA,male,27/09/1997,0780-841-241,rukundo.ntirenganya@rp.ac.rw,Agriculture,Level 6,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10062,Habimana Kamanzi  ,M,1999-05-12,0759 051 518,habimana.kamanzi@rp.ac.rw,Electrical Eng.,Level 5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10004,Muhire Habimana,female,03/18/2002,0796965328,muhire.habimana@rp.ac.rw,mech engineering,Level 4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10018,Nshimiyimana Gashumba,M,1999-06-21,0785014294,nshimiyimana.gashumba@rp.ac.rw,Civil Eng,L4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10039,Nshimiyimana Ntirenganya,male,25/09/1997,+250781465840,nshimiyimana.ntirenganya@rp.ac.rw,mech engineering,LEVEL 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10009,Uwimana Niyomukiza,Female,1997-27-05,0731165667,uwimana.niyomukiza@rp.ac.rw,agricultural,L4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10068,NSHIMIYIMANA Uwimana,Male,15 Sep 1995,0724-609-539,nshimiyimana.uwimana@rp.ac.rw,computer science,Level 4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10007,Nshimiyimana Uwimana,male,2003-03-17,0778-248-963,nshimiyimana.uwimana@rp.ac.rw,Civil Engineering,L5,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10037,Niyonzima Habimana,,2002-06-06,0716 808 760,niyonzima.habimana@rp.ac.rw,ME,LEVEL 3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10077,Gahire HABIMANA,,,0724225358,gahire.habimana@rp.ac.rw,Comp Science,L3,1899,CAM001,Huye,students_huye.csv,2026-02-19
+RP10063,Habimana Kamanzi,F,1996-06-12,0728-168-505,habimana.kamanzi@rp.ac.rw,agricultural,L4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10051,Niyonzima Nsanzimana,,2000-26-01,+250788470076,niyonzima.nsanzimana@rp.ac.rw,Agriculture,LEVEL 3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10047,Uwineza HABIMANA,male,1995-13-04,,uwineza.habimana@rp.ac.rw,Soft. Eng,L3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10037,niyonzima habimana,,2002-06-06,0716 808 760,niyonzima.habimana@rp.ac.rw,ME,LEVEL 3,1899,CAM001,Huye,students_huye.csv,2026-02-19
+RP10016,Gasana@# Nsanzimana,Female,1996-04-03,0798 262 045,gasana@#.nsanzimana@rp.ac.rw,Mechanical Engineering,Level 6,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10028,Rukundo habimana,M,21 Feb 1995,+250782628498,rukundo.habimana@rp.ac.rw,EEng,L3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10042,Tuyishime Mugisha,,20 Jul 1997,0772 400 504,tuyishime.mugisha@rp.ac.rw,software engineering,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10059,Ndayisaba Uwimana,,06/10/1999,0718-835-523,ndayisaba.uwimana@rp.ac.rw,Mechanical Engineering,Level 5,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10027,Manzi@# Umubyeyi,Male,09/21/2003,0766319314,manzi@#.umubyeyi@rp.ac.rw,Electrical Engineering,Level 3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10049,Gahire Uwimana,M,02/08/2001,0771-390-053,gahire.uwimana@rp.ac.rw,CIVIL ENGINEERING,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10025,Uwineza Gashumba,F,1999-06-02,0704 653 755,uwineza.gashumba@rp.ac.rw,Software Engineering,L5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10044,Nshimiyimana Bizimungu,F,26 Mar 1997,0740 640 909,nshimiyimana.bizimungu@rp.ac.rw,ME,Level 6,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10046,ishimwe gashumba@#,Male,2003-05-16,+250786851604,ishimwe.gashumba@#@rp.ac.rw,ME,L3,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10076,RUKUNDO sebazungu,F,2003-15-01,,rukundo.sebazungu@rp.ac.rw,agricultural,Level 4,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10058,Rukundo Twagirayezu,,1999-11-22,+250786641605,rukundo.twagirayezu@rp.ac.rw,Mechanical Engineering,L4,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10033,UWERA Twagirayezu,M,13 Sep 2003,0749909133,uwera.twagirayezu@rp.ac.rw,Comp Science,Level 5,2020,CAM001,Huye,students_huye.csv,2026-02-19
+RP10075,gahire twagirayezu,M,2002-12-16,0725831323,gahire.twagirayezu@rp.ac.rw,AGRICULTURE,L4,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10060,Mukamana nzabahimana,male,2000-15-03,0755271774,mukamana.nzabahimana@rp.ac.rw,Electrical Eng.,Level 4,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10064,Tuyishime Kamanzi@#,,2000-10-09,0729622292,tuyishime.kamanzi@#@rp.ac.rw,Agriculture,Level 6,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10074,Mukamana Bizimungu,male,1996-04-09,0744-739-473,mukamana.bizimungu@rp.ac.rw,Agric,LEVEL 3,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10038,Gahire Uwimana,female,30 Nov 1999,+250782480861,gahire.uwimana@rp.ac.rw,software engineering,Level 5,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10030,Uwera Nsanzimana,Male,30 Mar 2002,0734 957 885,uwera.nsanzimana@rp.ac.rw,Soft. Eng,LEVEL 3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10002,KAYITESI bizimungu,F,,0795-931-034,kayitesi.bizimungu@rp.ac.rw,AGRICULTURE,L5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10053,Gahire Bizimungu,female,08/31/1999,0771111615,gahire.bizimungu@rp.ac.rw,mech engineering,L4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10022,Niyonzima Uwimana@#,,1995-07-25,0789-579-868,niyonzima.uwimana@#@rp.ac.rw,Electrical Eng.,LEVEL 3,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10003,Gahire Habimana@#,Female,2002-07-08,0776 483 503,gahire.habimana@#@rp.ac.rw,Agric,Level 4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10024,Uwimana Bizimungu,,02 Aug 2003,+250786889373,,Computer Science,L4,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10080,Gasana kamanzi,male,25/11/2001,+250782787747,gasana.kamanzi@rp.ac.rw,agricultural,Level 6,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10075,Gahire Twagirayezu,M,2002-12-16,0725831323,gahire.twagirayezu@rp.ac.rw,AGRICULTURE,L4,2023,CAM001,Huye,students_huye.csv,2026-02-19
+RP10021,Ingabire Gashumba,,09/07/1997,0717-693-676,ingabire.gashumba@rp.ac.rw,software engineering,Level 3,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10061,Gahire Mugisha,male,2002-03-25,0707935978,gahire.mugisha@rp.ac.rw,Agriculture,L4,1899,CAM001,Huye,students_huye.csv,2026-02-19
+RP10072,Ndayisaba G@shumb@,M,1996-02-25,0727570596,ndayisaba.g@shumb@@rp.ac.rw,AGRICULTURE,L5,2022,CAM001,Huye,students_huye.csv,2026-02-19
+RP10015,Kayitesi Nzabahimana,F,1997-10-25,,kayitesi.nzabahimana@rp.ac.rw,computer science,Level 5,2021,CAM001,Huye,students_huye.csv,2026-02-19
+RP10052,Habimana kamanzi,male,1999-10-04,,habimana.kamanzi@rp.ac.rw,AGRICULTURE,Level 6,2023,CAM001,Huye,students_huye.csv,2026-02-19

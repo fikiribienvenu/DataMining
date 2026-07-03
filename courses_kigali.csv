@@ -1,0 +1,61 @@
+Course_Code,Course_Title,Program,Credits,Semester,Level,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+SE101,Intro to Programming,SW Engineering,4,S2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+se102,Web Development Basics,Soft. Eng,-1,S1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+SE2-01,Database Systems,software engineering,-1,Sem 2,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+SE-202,Software Design,software engineering,,S2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+se301,Mobile Development,software engineering,3,Sem 2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+SE3-02,Cloud Computing,Software Engineering,3,S1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ce101,Engineering Maths,Civil Engineering,-1,Sem 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ce102,Structural Analysis,CIVIL ENGINEERING,5,Sem 2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CE201 ,Fluid Mechanics,Civil Engineering,5,2,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CE-202,Geotechnics,Civil Engineering,3,2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CE3-01,Transportation Eng,Civil Eng,,1,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ce302,Environmental Eng,CIVIL ENGINEERING,three,2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+BA1-01,Principles of Management,Business Administration,3,S1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+BA-102,Marketing Fundamentals,BBA,three,S2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+BA201 ,Financial Accounting,Business Administration,3,Sem 2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ba202,Business Statistics,business administration,4,S2,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+BA301 ,Strategic Management,business administration,,1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+BA302,Human Resources,Business Admin,5,Semester 1,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+NU101,Anatomy & Physiology,Nursing,three,S1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+NU1-02,Pharmacology,Nursing,-1,Semester 1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+NU2-01,Clinical Nursing,Nursng,3,Sem 2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+NU-202,Mental Health,Nursng,4,Sem 2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+nu301,Community Health,Nursng,5,Semester 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+NU302 ,Obstetrics,Nursng,3,Sem 2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG101,Crop Science,Agric,,S2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG102 ,Animal Science  ,Agriculture,,S1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG-201,Soil Science,Agric,3,Semester 1,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG-202,Agribusiness,Agric,3,S2,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG3-01,Food Processing,Agric,5,1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AG3-02,Irrigation,agricultural,3,S1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+EE101,Circuit Theory,EEng,3,S1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+EE102 ,Digital Electronics  ,Electrical Engineering,5,1,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+EE-201,Power Systems,Electrical Eng.,three,Sem 1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ee202,Control Systems,Elec. Eng,,S2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+EE301,Telecommunications,Elec. Eng,,Sem 2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ee302,Renewable Energy,Elec. Eng,3,Sem 2,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS101,Intro to CS,computer science,3,1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS1-02,Algorithms,Comp Science,3,1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS-201,Operating Systems,Computer Science,5,S2,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS202 ,Computer Networks  ,computer science,4,S1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS3-01,Artificial Intelligence,computer science,3,S1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+CS302,Cybersecurity,Computer Science,3,1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AC101,Financial Accounting I,Accounting,-1,Semester 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AC102 ,Cost Accounting,Acctg,3,Sem 2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AC201,Taxation,ACCOUNTING,5,S1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AC-202,Audit & Assurance,ACCOUNTING,4,1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+AC301,Advanced Accounting,ACCOUNTING,,Sem 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ac302,Public Finance,Accountng,three,1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+to101,Tourism Principles,tourism,,Sem 1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+TO102,Hospitality Management,Tour & Hospitality,4,Semester 1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+TO2-01,Travel Operations  ,Tourism,three,2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+TO202 ,Event Management,TOURISM,5,Sem 2,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+TO-301,Eco-tourism,Tourism,,1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+TO3-02,Tour Guiding,Tourism,three,1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ME101,Engineering Drawing,ME,4,Semester 1,Level 3,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ME1-02,Thermodynamics,Mech. Eng,three,Semester 1,Level 5,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ME2-01,Fluid Power,Mechanical Engineering,4,Sem 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ME202,Manufacturing Processes,Mech. Eng,3,Sem 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19
+ME301 ,Machine Design,Mech. Eng,3,S2,Level 6,CAM002,Kigali,courses_kigali.csv,2026-02-19
+me302,Maintenance Eng,Mech. Eng,3,Semester 1,Level 4,CAM002,Kigali,courses_kigali.csv,2026-02-19

@@ -1,0 +1,329 @@
+Student_ID,Course_Code,Assessment_Type,Mark,Academic_Year,Semester,Assessment_Date,Attendance_Rate,Campus_ID,Campus_Name,Source_Campus_File,Upload_Date
+RP20059,nu202,Exam,71.3,2022-2023,Sem 2,30 Jun 2022,56.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20046,NU2-01,assignment,43.9,2022-2023,S2,2025-20-02,81.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20064,ME201 ,Cat,90.2,2022/2023,Sem 2,10/02/2023,78.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20069,CS102 ,assignment,49.9,2023-24,S2,2022-01-18,58.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20029,AG102 ,exam,76.2,2024/2025,Sem 2,2023-16-08,54.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20028,se101,EXAM,61.7,2023-24,Sem 1,08/10/2023,80.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20072,SE102 ,Assignment,47.4,2024/25,Sem 2,2022-10-17,78.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20037,TO202 ,Practical,60.4,2024/25,Sem 1,2023-19-04,76.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20063,AC1-01,assignment,122.1,2022-2023,S2,2022-13-06,85.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20065,SE102,ASSIGNMENT,47.2,2022/2023,Sem 1,2023-30-12,96.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20039,nu102,Assignment,65.8,2024/2025,Sem 1,2024-29-06,54.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20015,AG1-01,Practical,,2022/2023,2,2024-04-05,98.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20007,ME201 ,EXAM,71.4,2024/25,Sem 1,2022-04-26,61.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20008,ba202,assignment,66.0,2022-2023,Sem 2,10/08/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20060,CS201,assignment,56.8,2024/25,1,2023-16-01,85.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20071,TO1-02,Cat,,2022-2023,1,31/08/2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20057,NU2-01,CAT,85.4,2023-24,S1,09/07/2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20057,nu101,ASSIGNMENT,85.7,2023/2024,1,04/10/2023,85.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20011,ag102,Assignment,46.9,2023/2024,Sem 2,2024-02-25,52.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20001,CS1-02,ASSIGNMENT,27.8,2022/2023,S2,01/06/2024,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20012,ag201,EXAM,53.2,2024/25,S1,05/11/2024,76.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20018,EE202 ,Exam,56.5,2022/2023,S2,2022-10-07,73.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20048,ba201,CAT,59.6,2022-2023,S1,23 Aug 2023,83.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20022,AG2-01,Assignment,39.7,2024/25,S2,2023-12-04,81.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20029,AG201,assignment,40.3,2022-2023,Sem 2,2022-11-18,53.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20048,BA2-02,assignment,22.0,2024/25,S2,2022-02-12,96.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20032,ME2-01,CAT,81.9,2023/2024,S1,2024-05-13,80.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20035,cs201,Cat,61.3,2023/2024,2,18/01/2024,83.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20055,AG202 ,exam,53.6,2023/2024,Sem 1,2025-31-05,81.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20072,SE201,CAT,47.1,2023/2024,S2,07/02/2023,65.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20044,AG101 ,ASSIGNMENT,64.1,2023/2024,S2,05 Sep 2024,90.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20051,to102,ASSIGNMENT,50.7,2023/2024,1,14 Sep 2022,87.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20076,TO201,CAT,51.1,2024/2025,Sem 1,2025-14-03,73.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20018,EE1-02,Assignment,80.1,2022-2023,Sem 1,2023-07-07,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20021,CS1-01,Assignment,67.7,2024/25,1,09/28/2023,71.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20004,ME2-02,exam,,2022/2023,1,17 Sep 2023,62.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20073,CE202,EXAM,83.3,2022/2023,Sem 2,07 Nov 2024,75.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20005,CE102 ,assignment,,2023-24,S1,2025-01-19,90.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20054,SE202,ASSIGNMENT,44.0,2022-2023,1,2022-15-08,99.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20014,NU202 ,exam,55.6,2024/2025,Sem 2,2022-05-12,67.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20053,NU202 ,Assignment,124.6,2022-2023,Sem 1,2023-09-06,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20041,ME2-01,Assignment,75.0,2024/25,S1,2024-10-13,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20035,CS202 ,Exam,63.2,2022/2023,Sem 1,2022-03-03,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20004,ME1-02,Practical,60.9,2022/2023,S2,25 Jan 2022,86.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20048,BA1-02,Cat,56.7,2022-2023,S2,2023-04-28,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20021,CS202 ,EXAM,53.2,2024/2025,S1,2022-08-21,98.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20031,se101,Cat,51.8,2022-2023,S1,31/12/2023,95.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20024,BA1-01,Cat,55.3,2023-24,Sem 2,2024-06-08,95.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20056,NU102 ,assignment,75.9,2023/2024,Sem 1,07/09/2022,75.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20013,EE101,ASSIGNMENT,81.9,2022-2023,2,12/11/2023,92.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20050,ee102,Practical,,2022-2023,Sem 2,2022-08-13,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20040,BA201,assignment,77.1,2023/2024,S2,31 Aug 2024,63.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20001,CS202 ,assignment,56.2,2023/2024,1,28/06/2022,76.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20050,ee101,Assignment,69.6,2022-2023,S1,07/12/2024,81.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20050,EE201,ASSIGNMENT,55.9,2023/2024,1,2024-03-12,80.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20003,nu101,EXAM,118.8,2024/2025,S1,2024-08-12,68.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20022,AG101 ,EXAM,66.2,2023/2024,Sem 1,02/04/2024,84.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20018,EE101 ,Practical,98.2,2024/2025,S1,2025-07-04,55.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20079,AG2-02,assignment,125.5,2024/25,1,17 Oct 2024,79.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20043,TO1-02,Cat,83.7,2022/2023,Sem 2,26/03/2025,84.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20058,me202,EXAM,110.7,2023/2024,S2,2023-01-02,84.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20064,ME1-01,Assignment,71.8,2022/2023,S2,2022-21-01,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20055,AG101,EXAM,,2022/2023,S2,2023-06-04,64.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20075,AG101 ,assignment,63.2,2023-24,1,09 Sep 2023,84.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20033,EE102,assignment,65.3,2023-24,S2,15 Nov 2023,79.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20004,me101,assignment,53.9,2023-24,Sem 1,21/04/2023,83.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20039,NU202,assignment,66.2,2022-2023,Sem 1,30/05/2023,77.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20013,EE102,Practical,66.8,2023-24,Sem 1,08/09/2023,83.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20011,AG101,Assignment,76.0,2024/2025,S2,2022-11-09,81.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20066,SE1-01,assignment,72.3,2022/2023,Sem 1,07/31/2023,84.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20032,me102,CAT,61.4,2024/2025,1,22 Aug 2024,63.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20059,NU102 ,exam,71.7,2022/2023,1,2024-21-12,91.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20043,TO202,Cat,141.7,2023/2024,Sem 1,2022-10-12,55.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20016,CS201 ,ASSIGNMENT,49.6,2023-24,Sem 1,04 Oct 2022,75.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20070,CS101,Exam,72.9,2023/2024,Sem 2,2022-11-12,73.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20007,ME202,Assignment,58.1,2023-24,1,2023-06-26,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20046,NU101,exam,64.7,2023/2024,1,05/29/2025,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20035,CS101 ,Practical,76.0,2022/2023,S2,28/06/2024,91.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20075,AG201,Assignment,53.2,2024/2025,Sem 1,2024-09-03,62.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20046,NU1-02,assignment,53.4,2022-2023,S1,27 Sep 2022,98.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20033,ee101,assignment,75.6,2022-2023,Sem 1,01 Apr 2024,65.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20019,AG202 ,Cat,61.8,2024/25,Sem 1,17 Jul 2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20028,SE1-02,assignment,93.9,2022/2023,S1,2022-02-24,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20020,EE1-01,CAT,37.0,2024/2025,S1,07 Oct 2024,92.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20026,EE201 ,ASSIGNMENT,71.9,2024/2025,2,10/18/2023,95.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20042,NU1-02,assignment,141.7,2023/2024,2,2022-11-21,51.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20052,CS102,Cat,,2023/2024,S1,05/02/2023,52.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20007,ME102,Practical,66.2,2024/2025,1,2022-26-06,63.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20056,NU2-02,exam,116.2,2023/2024,Sem 1,03/03/2024,82.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20080,EE1-01,Practical,43.4,2023-24,Sem 1,01/08/2025,97.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20001,CS201,EXAM,59.9,2022/2023,S2,2022-12-11,69.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20077,se201,assignment,49.5,2024/25,1,28/09/2022,55.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20019,AG201 ,exam,90.9,2022-2023,S1,2024-04-21,82.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20061,BA201,CAT,81.3,2024/2025,Sem 2,2023-18-10,99.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20030,AC202 ,assignment,57.6,2023-24,Sem 2,28/03/2025,80.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20076,to102,exam,72.9,2024/2025,Sem 1,2023-07-19,75.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20056,NU101,Cat,97.1,2022-2023,Sem 2,01/31/2022,86.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20028,SE2-01,Cat,76.8,2023/2024,Sem 2,16/01/2025,62.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20008,ba102,Practical,27.4,2023/2024,Sem 1,09/13/2023,53.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20051,to201,CAT,,2023-24,Sem 1,2024-11-21,64.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20012,AG1-02,assignment,54.5,2024/25,1,2024-09-20,59.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20007,ME201 ,EXAM,71.4,2024/25,Sem 1,2022-04-26,61.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20067,se202,Cat,81.6,2024/25,S1,2023-03-08,91.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20042,NU201 ,Exam,63.2,2023/2024,2,06 Sep 2024,85.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20006,cs101,ASSIGNMENT,61.8,2022-2023,1,2024-04-23,52.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20071,TO101,Cat,54.8,2022/2023,S2,03/20/2025,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20038,CE202,ASSIGNMENT,53.0,2023-24,1,18 May 2025,72.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20071,to202,Cat,68.7,2023/2024,Sem 1,2025-03-08,51.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20042,NU202,Practical,77.0,2024/25,S1,10/28/2024,69.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20070,CS2-02,CAT,71.2,2023-24,S1,2022-08-30,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20034,ag201,Practical,87.3,2022/2023,S1,2024-08-04,89.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20077,SE202,EXAM,52.9,2022-2023,2,14/11/2022,77.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20013,ee201,exam,30.0,2023/2024,S2,2022-08-09,55.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20038,CE2-01,exam,57.1,2022/2023,S1,2023-10-28,85.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20022,AG2-02,EXAM,48.0,2023-24,1,10/09/2023,51.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20013,EE2-02,exam,-2.3,2024/25,S2,11/14/2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20014,nu101,EXAM,77.3,2023/2024,S2,2022-09-24,60.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20029,AG101 ,CAT,,2023-24,1,2022-08-07,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20050,EE202 ,EXAM,69.5,2023/2024,S1,2022-07-07,71.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20016,CS2-02,Cat,68.5,2024/25,2,05/19/2022,63.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20026,EE1-02,Cat,92.1,2022/2023,S2,05/16/2024,59.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20043,to101,assignment,70.3,2024/2025,Sem 1,03/04/2024,73.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20010,CS101,ASSIGNMENT,92.5,2022/2023,1,18/06/2025,98.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20023,SE202 ,ASSIGNMENT,55.4,2023-24,Sem 1,2023-08-06,97.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20046,NU202,Exam,100.3,2024/25,2,2022-08-06,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20069,CS201,EXAM,68.8,2023/2024,Sem 2,28/08/2022,95.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20009,AC102,ASSIGNMENT,33.3,2024/2025,Sem 2,2024-05-05,76.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20078,TO102,exam,,2023-24,1,30/04/2022,98.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20010,CS102,Cat,72.1,2023/2024,1,26/07/2022,53.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20014,NU1-02,Assignment,46.0,2024/25,S2,07 Aug 2022,73.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20078,TO1-01,Practical,,2023/2024,Sem 2,2022-09-15,63.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20061,BA202 ,exam,,2022/2023,2,2022-30-09,90.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20067,se102,exam,70.5,2022/2023,Sem 2,2022-08-05,80.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20049,TO102 ,Exam,53.9,2023/2024,S1,04/03/2023,98.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20034,AG202,exam,71.6,2023-24,S1,2023-01-26,85.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20033,ee201,assignment,69.4,2022/2023,Sem 2,2023-12-12,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20051,to101,EXAM,83.9,2022/2023,1,07/11/2023,80.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20075,ag102,Cat,76.9,2023/2024,2,2024-29-03,72.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20039,NU201,exam,,2022/2023,2,2025-01-17,52.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20031,SE201,Exam,,2023/2024,2,17/03/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20030,AC102 ,ASSIGNMENT,,2024/25,S1,09/29/2023,81.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20015,AG201 ,exam,56.8,2022/2023,2,13 Jul 2022,94.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20030,ac201,exam,47.9,2022-2023,Sem 1,19 Aug 2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20057,NU102,EXAM,-16.5,2024/2025,1,17/09/2024,57.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20003,NU202,Practical,79.3,2022/2023,S1,2022-01-06,62.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20057,nu202,Cat,66.6,2023/2024,Sem 1,2022-17-04,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20074,se101,Practical,86.0,2024/2025,2,2023-09-13,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20049,TO2-02,ASSIGNMENT,40.2,2024/2025,Sem 1,27 Nov 2024,69.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20051,TO202,Cat,52.8,2022/2023,2,14 Jul 2024,54.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20017,EE102 ,Exam,87.6,2023-24,2,04/05/2023,66.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20067,se201,assignment,68.6,2024/25,Sem 1,06/16/2022,83.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20059,nu101,Exam,45.6,2023-24,2,2022-11-05,54.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20037,TO102,ASSIGNMENT,72.4,2024/2025,Sem 1,04/29/2024,57.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20015,AG102,Assignment,94.9,2024/25,S1,2025-22-01,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20032,ME101 ,exam,72.4,2023/2024,Sem 1,22 Mar 2022,73.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20037,TO101 ,Exam,44.8,2024/25,Sem 2,14 Feb 2024,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20035,cs102,assignment,,2022/2023,S2,2022-07-24,98.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20080,ee202,EXAM,47.9,2023-24,S1,12/02/2023,82.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20052,cs101,Practical,77.8,2022-2023,S1,04/16/2023,94.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20024,BA102 ,exam,40.7,2023/2024,S1,2023-09-27,52.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20039,NU101 ,CAT,,2023-24,2,13 Jan 2025,71.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20060,CS102,assignment,133.0,2024/2025,2,05/29/2024,89.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20071,TO201,Assignment,,2024/25,Sem 2,2023-10-03,64.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20053,NU201,assignment,91.5,2024/2025,S1,2024-03-14,76.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20079,ag201,Exam,63.0,2024/2025,Sem 2,22 Feb 2024,59.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20032,ME202 ,exam,37.8,2023-24,S1,13 Jun 2024,97.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20062,ME101 ,ASSIGNMENT,49.8,2022-2023,Sem 2,2023-09-27,96.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20063,ac201,Practical,44.9,2022/2023,S1,2022-17-10,83.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20045,AG101,CAT,64.1,2022-2023,S2,16 Mar 2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20064,ME102,EXAM,85.3,2024/2025,Sem 1,2022-07-19,68.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20053,NU101 ,CAT,84.2,2023/2024,S2,2023-09-07,99.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20075,AG2-02,Exam,56.8,2023/2024,Sem 2,2025-01-05,53.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20043,TO201,EXAM,68.8,2024/25,2,2024-18-04,55.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20019,AG102,EXAM,67.8,2022/2023,2,13 Nov 2022,52.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20012,ag202,assignment,75.4,2023-24,Sem 2,2024-03-12,60.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20038,ce101,Practical,75.0,2023-24,Sem 1,2023-03-07,73.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20006,CS202 ,ASSIGNMENT,52.8,2023/2024,S1,2024-04-26,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20027,NU201 ,EXAM,,2023-24,2,22/11/2023,73.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20009,ac101,Practical,55.8,2024/2025,1,07/11/2024,77.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20066,se102,Exam,,2022/2023,Sem 1,2022-20-09,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20028,se202,ASSIGNMENT,142.4,2022/2023,Sem 1,28 Dec 2024,88.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20076,to202,EXAM,50.0,2022-2023,2,02/02/2023,72.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20080,EE201 ,Cat,50.5,2024/2025,1,2023-04-05,60.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20034,AG102,assignment,11.2,2023-24,1,2024-06-26,56.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20027,NU101,assignment,121.8,2022-2023,2,2024-24-12,86.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20031,SE102,EXAM,80.5,2022-2023,2,2022-05-09,85.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20009,AC201 ,exam,57.3,2024/25,2,2022-11-01,51.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20021,CS2-01,assignment,61.5,2022-2023,S2,2024-02-18,60.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20026,EE2-02,exam,138.6,2023-24,S1,10/29/2022,93.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20023,se101,CAT,47.4,2022/2023,Sem 1,2022-05-20,76.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20005,CE2-02,Exam,40.4,2022/2023,S1,2022-07-13,98.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20019,ag101,exam,54.6,2024/25,Sem 1,03/09/2023,92.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20062,ME201 ,Exam,72.0,2023/2024,2,04/05/2023,53.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20070,CS2-01,assignment,48.9,2023/2024,2,29/05/2024,55.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20042,NU101,Exam,94.3,2022/2023,S2,04/14/2024,70.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20017,EE202,EXAM,95.7,2022-2023,S1,01/24/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20037,TO201,exam,57.8,2022-2023,Sem 2,11/20/2024,99.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20036,TO202 ,Exam,-3.1,2022-2023,S1,2023-01-31,57.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20029,AG2-02,EXAM,81.3,2023-24,Sem 2,04/05/2023,68.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20044,AG102 ,EXAM,102.4,2022/2023,Sem 1,24/11/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20018,EE201,CAT,37.0,2024/2025,S1,2022-05-22,96.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20045,AG2-02,exam,57.9,2022/2023,Sem 1,2023-04-02,97.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20041,ME102,exam,93.7,2024/2025,Sem 2,29/11/2023,55.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20040,ba102,Practical,74.5,2022-2023,2,2022-12-02,60.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20058,ME101,assignment,55.0,2024/2025,Sem 2,18 Feb 2024,95.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20008,BA101 ,Practical,65.7,2023/2024,1,2024-18-07,86.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20011,AG201 ,assignment,72.5,2024/2025,1,2022-07-12,69.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20080,EE201 ,Cat,50.5,2024/2025,1,2023-04-05,60.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20070,cs102,Assignment,78.2,2022-2023,S1,2022-09-14,66.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20002,ee202,assignment,62.0,2023-24,Sem 2,2024-02-12,86.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20079,AG101 ,Assignment,60.7,2022-2023,2,2024-09-26,80.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20003,nu201,CAT,67.3,2024/25,1,22 Feb 2023,69.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20002,ee102,Assignment,39.8,2022-2023,Sem 1,2024-13-04,82.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20024,BA201 ,exam,66.7,2023-24,Sem 1,2024-15-09,93.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20065,SE101 ,Exam,46.2,2024/2025,2,2025-03-08,61.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20007,ME101 ,ASSIGNMENT,,2022/2023,1,2023-01-16,92.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20002,EE201 ,Exam,83.3,2023-24,1,2022-25-10,58.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20047,BA1-02,assignment,63.7,2022/2023,S1,2023-10-21,93.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20065,SE202 ,Assignment,53.1,2022-2023,Sem 2,2025-05-30,97.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20062,ME2-02,CAT,69.9,2023/2024,2,06/13/2022,99.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20010,CS201 ,Exam,,2023-24,1,08/07/2024,92.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20067,SE101 ,EXAM,65.1,2023-24,S1,07 Sep 2023,99.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20044,AG2-01,Assignment,60.8,2024/25,Sem 2,2023-02-16,79.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20055,AG1-02,Assignment,75.9,2024/2025,S2,15 Jun 2024,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20020,EE201,assignment,88.2,2024/25,S2,13/03/2023,95.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20048,BA2-02,assignment,22.0,2024/25,S2,2022-02-12,96.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20049,to201,Exam,63.0,2023-24,2,20/01/2022,66.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20074,SE2-02,Assignment,81.6,2024/25,Sem 1,2022-08-10,87.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20069,CS202,Exam,73.9,2024/2025,1,26/08/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20040,ba102,Practical,74.5,2022-2023,2,2022-12-02,60.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20077,se101,exam,44.3,2024/2025,1,02/18/2023,65.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20072,SE202 ,EXAM,57.7,2024/2025,1,16/07/2024,83.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20011,ag202,assignment,56.5,2022/2023,S1,2023-18-02,52.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20058,me201,Exam,80.3,2024/2025,2,2023-11-28,73.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20059,NU201 ,ASSIGNMENT,91.8,2023-24,S2,2023-18-07,73.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20027,NU1-02,EXAM,83.4,2023/2024,Sem 2,11/06/2023,97.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20001,CS1-01,Cat,107.2,2024/25,2,13 Dec 2022,68.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20045,AG2-01,EXAM,70.5,2023-24,Sem 2,2025-06-25,76.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20005,CE101 ,EXAM,-9.1,2022-2023,S2,2025-04-01,78.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20025,CS1-01,EXAM,60.4,2024/25,2,24/06/2022,74.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20054,se201,CAT,63.7,2022-2023,Sem 1,11/27/2022,94.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20044,ag202,Exam,60.1,2023/2024,Sem 1,2024-04-19,52.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20002,EE101 ,assignment,68.3,2023/2024,2,2023-27-10,96.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20025,CS2-01,exam,37.7,2022-2023,Sem 1,2024-02-20,66.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20008,BA2-01,Practical,77.5,2023-24,1,2022-17-08,82.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20055,AG2-01,Practical,31.1,2023-24,1,2024-25-01,69.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20047,BA202,CAT,70.7,2022-2023,S1,07/12/2024,58.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20066,se202,Cat,63.5,2024/25,S1,20 Nov 2023,56.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20021,cs102,assignment,51.0,2024/2025,1,2024-04-21,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20017,EE1-01,ASSIGNMENT,43.3,2023-24,S1,06/02/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20052,CS201 ,Cat,76.6,2023/2024,Sem 2,01/05/2023,60.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20069,CS1-01,Assignment,39.9,2023/2024,S2,2022-16-07,65.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20078,TO201,Cat,45.3,2024/2025,Sem 1,2022-15-10,61.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20022,AG102 ,Cat,41.3,2024/25,2,05/31/2023,78.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20034,AG1-01,Practical,56.6,2024/25,S1,14 Apr 2022,94.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20048,BA101 ,assignment,59.5,2024/25,1,12/02/2024,75.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20023,SE201 ,CAT,89.8,2022-2023,Sem 2,2024-01-14,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20026,EE101 ,Cat,65.2,2023/2024,1,08/03/2022,57.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20041,ME1-01,exam,82.2,2022/2023,Sem 1,2024-03-01,70.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20080,EE102 ,EXAM,64.0,2022/2023,Sem 1,23/11/2024,72.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20060,CS202 ,assignment,31.3,2022/2023,Sem 1,26 Jun 2025,73.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20016,CS1-01,Cat,55.6,2023/2024,2,30/12/2023,69.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20053,nu102,Assignment,102.8,2023/2024,Sem 1,2024-04-11,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20049,TO101 ,Assignment,110.4,2023-24,S1,06/05/2024,83.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20063,ac202,Cat,43.3,2022/2023,1,2023-11-01,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20047,ba101,Exam,94.2,2024/2025,1,25/06/2022,86.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20024,BA2-02,ASSIGNMENT,58.2,2022/2023,S1,2023-17-02,81.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20064,ME202 ,Cat,79.1,2024/2025,2,27/07/2023,68.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20052,cs202,CAT,77.0,2022-2023,2,03 Jul 2024,59.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20074,SE102 ,Practical,47.4,2024/25,Sem 1,2025-05-19,56.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20077,SE1-02,Assignment,48.5,2022/2023,Sem 1,14 Jul 2024,82.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20054,SE102,CAT,47.0,2022/2023,S1,03/18/2025,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20041,ME202 ,Practical,60.0,2023-24,Sem 2,2024-22-03,84.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20016,CS1-02,assignment,42.0,2022-2023,2,07/31/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20068,nu201,ASSIGNMENT,46.5,2024/25,Sem 1,01 Jul 2023,84.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20058,me202,EXAM,110.7,2023/2024,S2,2023-01-02,84.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20006,CS102 ,assignment,90.4,2022-2023,Sem 2,09/15/2023,71.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20073,ce102,CAT,63.9,2024/2025,1,12 Dec 2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20079,AG102,assignment,84.1,2022-2023,1,2024-09-28,57.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20036,TO102 ,Cat,60.2,2024/2025,Sem 2,2023-06-10,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20012,ag101,Exam,54.5,2022/2023,Sem 2,11/02/2024,69.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20063,AC102,Exam,55.7,2024/25,1,2023-05-12,95.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20005,CE201 ,EXAM,47.6,2022/2023,Sem 1,2022-12-09,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20033,EE2-02,EXAM,89.3,2024/2025,2,11 Mar 2024,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20040,BA202,Cat,,2023/2024,S1,2023-12-03,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20073,ce101,Assignment,66.8,2022-2023,1,09/04/2024,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20060,cs101,assignment,72.8,2022/2023,S1,2022-07-03,84.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20025,CS1-02,EXAM,48.8,2022/2023,S2,03/02/2025,71.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20023,SE1-02,assignment,54.5,2024/2025,1,10/06/2024,90.8,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20040,BA101 ,assignment,89.0,2024/25,1,2022-12-09,75.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20038,CE1-02,assignment,48.6,2023/2024,2,2023-01-30,89.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20014,NU201 ,Cat,,2022/2023,1,2024-03-22,73.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20055,AG202 ,exam,53.6,2023/2024,Sem 1,2025-31-05,81.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20066,SE201,Practical,100.8,2022/2023,Sem 1,07/14/2022,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20015,AG202 ,Assignment,61.9,2022-2023,2,2022-13-06,50.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20025,CS2-02,Cat,40.3,2022/2023,2,2024-09-11,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20073,CE201 ,Exam,41.6,2022-2023,S2,02/26/2023,66.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20036,TO201 ,ASSIGNMENT,,2023-24,Sem 1,2024-12-05,66.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20004,ME201,Practical,53.5,2023/2024,S2,2024-05-11,53.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20068,NU102 ,Exam,83.2,2023-24,S2,2024-06-21,99.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20024,BA1-01,Cat,55.3,2023-24,Sem 2,2024-06-08,95.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20009,AC202 ,CAT,86.5,2024/2025,2,2025-05-03,52.2,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20062,ME102 ,Assignment,,2023-24,Sem 1,2022-07-10,58.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20056,nu201,CAT,88.6,2024/2025,2,29 Apr 2023,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20036,to101,Exam,62.9,2024/2025,Sem 1,22/12/2024,69.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20027,NU202,ASSIGNMENT,,2024/2025,2,2023-27-02,53.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20076,TO101 ,exam,40.8,2024/25,S2,2025-27-04,60.4,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20061,BA1-02,Cat,53.1,2022/2023,Sem 1,27/06/2024,79.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20054,SE1-01,Exam,-4.7,2022/2023,S2,2024-12-10,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20030,AC101 ,Exam,77.9,2024/25,1,2024-03-23,,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20068,NU2-02,assignment,60.9,2022/2023,S2,2025-30-01,82.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20003,NU102 ,EXAM,,2022-2023,Sem 1,27 Dec 2022,65.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20058,me102,CAT,37.6,2023/2024,S1,20 Jul 2023,97.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20072,SE101,assignment,,2022/2023,1,2023-10-06,68.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20020,EE102 ,CAT,73.6,2023/2024,S2,2022-02-09,67.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20017,EE2-01,EXAM,75.6,2023-24,Sem 2,26 May 2024,64.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20020,EE202 ,Assignment,69.6,2022-2023,1,12/29/2024,52.1,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20010,CS202,Assignment,45.6,2024/2025,S1,2024-05-02,93.9,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20031,SE2-02,ASSIGNMENT,59.0,2022-2023,S2,12/30/2024,64.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20047,BA201 ,ASSIGNMENT,107.7,2023/2024,S2,04/10/2023,56.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20045,AG1-02,EXAM,,2023/2024,Sem 2,19 Oct 2023,81.6,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20060,cs101,assignment,72.8,2022/2023,S1,2022-07-03,84.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20061,BA1-01,Exam,87.6,2024/25,S2,2023-27-11,86.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20068,NU1-01,CAT,45.8,2023-24,1,03/20/2022,79.5,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20078,TO202 ,Exam,103.9,2024/25,1,2022-16-02,81.7,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20006,CS2-01,EXAM,,2024/2025,2,2025-21-05,75.0,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20074,SE201 ,Practical,,2023-24,1,10/08/2024,57.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
+RP20065,SE201 ,Exam,,2024/2025,Sem 2,05 Jun 2025,57.3,CAM002,Kigali,assessments_kigali.csv,2026-02-19
